@@ -41,8 +41,8 @@
     title: 'Giotto Suite: a multi-scale and technology-agnostic spatial multi-omics analysis ecosystem'
     year: 2023
     preprint: true
-  stars: 396
-  last_push: '2026-11-23'
+  stars: 400
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -77,8 +77,8 @@
     title: A Python library for probabilistic analysis of single-cell omics data
     year: 2022
     preprint: false
-  stars: 1734
-  last_push: '2026-11-23'
+  stars: 1738
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -94,8 +94,8 @@
     title: Dictionary learning for integrative, multimodal and scalable single-cell analysis
     year: 2023
     preprint: false
-  stars: 2819
-  last_push: '2026-11-18'
+  stars: 2822
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -133,7 +133,7 @@
     title: 'SpatialExperiment: infrastructure for spatially-resolved transcriptomics data in R using Bioconductor'
     year: 2022
     preprint: false
-  stars: 74
+  stars: 77
   last_push: '2025-05-28'
   archived: false
   source: seed
@@ -152,8 +152,8 @@
     title: 'Squidpy: a scalable framework for spatial omics analysis'
     year: 2022
     preprint: false
-  stars: 616
-  last_push: '2026-11-20'
+  stars: 618
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -216,7 +216,7 @@
     year: 2022
     preprint: false
   stars: 90
-  last_push: '2026-11-16'
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -274,7 +274,7 @@
     year: 2024
     preprint: false
   stars: 299
-  last_push: '2026-11-20'
+  last_push: '2026-11-26'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -308,7 +308,7 @@
   platforms:
   - Xenium
   stars: 46
-  last_push: '2026-11-16'
+  last_push: '2026-11-27'
   archived: false
   source: github-search
   added: '2026-11-03'
@@ -379,8 +379,8 @@
     title: 'SpatialData: an open and universal data framework for spatial omics'
     year: 2024
     preprint: false
-  stars: 408
-  last_push: '2026-11-23'
+  stars: 412
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -402,7 +402,7 @@
     year: 2024
     preprint: false
   stars: 108
-  last_push: '2026-11-23'
+  last_push: '2026-11-26'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -441,7 +441,7 @@
     year: 2023
     preprint: true
   stars: 59
-  last_push: '2026-11-23'
+  last_push: '2026-11-25'
   archived: false
   source: github-search
   added: '2026-11-03'
@@ -456,7 +456,7 @@
   platforms:
   - Xenium
   stars: 0
-  last_push: '2026-11-05'
+  last_push: '2026-11-25'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -491,7 +491,7 @@
   - Xenium
   - MERFISH/MERSCOPE
   stars: 102
-  last_push: '2026-11-16'
+  last_push: '2026-11-23'
   archived: false
   source: github-search
   added: '2026-11-03'
@@ -525,8 +525,8 @@
     title: 'QuPath: Open source software for digital pathology image analysis'
     year: 2017
     preprint: false
-  stars: 1479
-  last_push: '2026-11-23'
+  stars: 1480
+  last_push: '2026-11-27'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -540,8 +540,8 @@
   platforms:
   - Xenium
   - CosMx
-  stars: 73
-  last_push: '2026-11-18'
+  stars: 74
+  last_push: '2026-11-28'
   archived: false
   source: github-search
   added: '2026-11-03'
@@ -579,7 +579,7 @@
     year: 2024
     preprint: false
   stars: 89
-  last_push: '2026-11-23'
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -595,8 +595,8 @@
     title: 'TissUUmaps 3: Improvements in interactive visualization, exploration, and quality assessment of large-scale spatial omics data'
     year: 2023
     preprint: false
-  stars: 15
-  last_push: '2026-11-19'
+  stars: 18
+  last_push: '2026-11-27'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -612,8 +612,8 @@
     title: 'Vitessce: integrative visualization of multimodal and spatially resolved single-cell data'
     year: 2024
     preprint: false
-  stars: 275
-  last_push: '2026-11-20'
+  stars: 276
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -631,7 +631,7 @@
     title: 'Viv: multiscale visualization of high-resolution multiplexed bioimaging data on the web'
     year: 2022
     preprint: false
-  stars: 373
+  stars: 374
   last_push: '2026-10-21'
   archived: false
   source: seed
@@ -650,7 +650,7 @@
     title: 'GEAR Genomics: a user-friendly, open-source web platform enabling interactive genomic analysis for molecular biologists'
     year: 2026
     preprint: false
-  stars: 55
+  stars: 56
   last_push: '2026-08-19'
   archived: false
   source: github-search
@@ -967,7 +967,7 @@
     title: 'Spotiflow: accurate and efficient spot detection for fluorescence microscopy with deep stereographic flow regression'
     year: 2025
     preprint: false
-  stars: 148
+  stars: 149
   last_push: '2026-06-08'
   archived: false
   source: seed
@@ -986,7 +986,7 @@
     title: 'starfish: scalable pipelines for image-based transcriptomics'
     year: 2021
     preprint: false
-  stars: 251
+  stars: 252
   last_push: '2026-11-16'
   archived: false
   source: seed
@@ -1005,7 +1005,7 @@
     title: Cell segmentation in imaging-based spatial transcriptomics
     year: 2021
     preprint: false
-  stars: 219
+  stars: 222
   last_push: '2026-10-02'
   archived: false
   source: seed
@@ -1055,7 +1055,7 @@
     title: 'Cellpose-SAM: superhuman generalization for cellular segmentation'
     year: 2025
     preprint: true
-  stars: 2457
+  stars: 2463
   last_push: '2026-06-14'
   archived: false
   source: seed
@@ -1072,7 +1072,7 @@
     title: 'CellSAM: A Foundation Model for Cell Segmentation'
     year: 2023
     preprint: true
-  stars: 221
+  stars: 222
   last_push: '2026-10-28'
   archived: false
   source: seed
@@ -1125,7 +1125,7 @@
     title: Deep Learning Automates the Quantitative Analysis of Individual Cells in Live-Cell Imaging Experiments
     year: 2016
     preprint: false
-  stars: 480
+  stars: 481
   last_push: '2026-06-04'
   archived: false
   source: seed
@@ -1176,7 +1176,7 @@
     title: 'InstanSeg: an embedding-based instance segmentation algorithm optimized for accurate, efficient and portable cell segmentation'
     year: 2024
     preprint: true
-  stars: 254
+  stars: 255
   last_push: '2026-09-29'
   archived: false
   source: seed
@@ -1233,8 +1233,8 @@
     title: Cell simulation as cell segmentation
     year: 2025
     preprint: false
-  stars: 198
-  last_push: '2026-11-18'
+  stars: 200
+  last_push: '2026-11-25'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -1441,7 +1441,7 @@
   platforms:
   - Xenium
   stars: 33
-  last_push: '2026-11-16'
+  last_push: '2026-11-23'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -1511,7 +1511,7 @@
     title: Standardized metrics for assessment and reproducibility of imaging-based spatial transcriptomics datasets
     year: 2025
     preprint: false
-  stars: 16
+  stars: 17
   last_push: '2026-05-06'
   archived: false
   source: seed
@@ -1589,7 +1589,7 @@
     year: 2021
     preprint: false
   stars: 67
-  last_push: '2026-11-23'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-03'
@@ -1608,7 +1608,7 @@
     title: Robust decomposition of cell type mixtures in spatial transcriptomics
     year: 2021
     preprint: false
-  stars: 495
+  stars: 498
   last_push: '2026-11-05'
   archived: false
   source: seed
@@ -1717,7 +1717,7 @@
     year: 2025
     preprint: false
   stars: 221
-  last_push: '2026-11-16'
+  last_push: '2026-11-25'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -1786,7 +1786,7 @@
     title: Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram
     year: 2021
     preprint: false
-  stars: 377
+  stars: 379
   last_push: '2025-07-01'
   archived: false
   source: seed
@@ -1826,7 +1826,7 @@
     title: BANKSY unifies cell typing and tissue domain segmentation for scalable spatial omics data analysis
     year: 2024
     preprint: false
-  stars: 172
+  stars: 173
   last_push: '2026-11-19'
   archived: false
   source: seed
@@ -1849,7 +1849,7 @@
     year: 2023
     preprint: false
   stars: 206
-  last_push: '2026-11-23'
+  last_push: '2026-11-30'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -1947,7 +1947,7 @@
     title: Spatially informed clustering, integration, and deconvolution of spatial transcriptomics with GraphST
     year: 2023
     preprint: false
-  stars: 165
+  stars: 166
   last_push: '2024-03-19'
   archived: false
   source: seed
@@ -1967,7 +1967,7 @@
     year: 2026
     preprint: true
   stars: 1
-  last_push: '2026-11-02'
+  last_push: '2026-11-27'
   archived: false
   source: europepmc
   added: '2026-11-03'
@@ -2166,8 +2166,8 @@
     title: 'spatstat : An R Package for Analyzing Spatial Point Patterns'
     year: 2005
     preprint: false
-  stars: 209
-  last_push: '2026-09-28'
+  stars: 210
+  last_push: '2026-11-27'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -2204,7 +2204,7 @@
     year: 2022
     preprint: false
   stars: 12
-  last_push: '2026-11-23'
+  last_push: '2026-11-24'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -2271,7 +2271,7 @@
     title: nnSVG for the scalable identification of spatially variable genes using nearest-neighbor Gaussian processes
     year: 2023
     preprint: false
-  stars: 25
+  stars: 26
   last_push: '2026-07-14'
   archived: false
   source: seed
@@ -2291,7 +2291,7 @@
     title: 'SPARK-X: non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies'
     year: 2021
     preprint: false
-  stars: 68
+  stars: 69
   last_push: '2022-11-17'
   archived: false
   source: seed
@@ -2365,7 +2365,7 @@
     title: Screening cell–cell communication in spatial transcriptomics via collective optimal transport
     year: 2023
     preprint: false
-  stars: 153
+  stars: 154
   last_push: '2026-06-25'
   archived: false
   source: seed
@@ -2384,8 +2384,8 @@
     title: LIANA+ provides an all-in-one framework for cell–cell communication inference
     year: 2024
     preprint: false
-  stars: 327
-  last_push: '2026-11-12'
+  stars: 330
+  last_push: '2026-11-26'
   archived: false
   source: seed
   added: '2026-11-03'
@@ -2489,7 +2489,7 @@
     title: Search and match across spatial omics samples at single-cell resolution
     year: 2024
     preprint: false
-  stars: 44
+  stars: 45
   last_push: '2024-10-26'
   archived: false
   source: seed
@@ -2593,7 +2593,7 @@
     title: 'STalign: Alignment of spatial transcriptomics data using diffeomorphic metric mapping'
     year: 2023
     preprint: false
-  stars: 116
+  stars: 118
   last_push: '2026-10-16'
   archived: false
   source: seed
@@ -2610,7 +2610,7 @@
     title: Virtual alignment of pathology image series for multi-gigapixel whole slide images
     year: 2023
     preprint: false
-  stars: 249
+  stars: 252
   last_push: '2025-06-25'
   archived: false
   source: seed
@@ -2748,7 +2748,7 @@
     title: 'SpatialAgent: An autonomous AI agent for spatial biology'
     year: 2025
     preprint: true
-  stars: 225
+  stars: 226
   last_push: '2026-09-22'
   archived: false
   source: seed
@@ -2854,7 +2854,7 @@
     title: A high-resolution transcriptomic and spatial atlas of cell types in the whole mouse brain
     year: 2023
     preprint: false
-  stars: 132
+  stars: 135
   last_push: '2026-11-17'
   archived: false
   source: seed
@@ -2873,7 +2873,7 @@
     title: 'HEST-1k: A Dataset for Spatial Transcriptomics and Histology Image Analysis'
     year: 2024
     preprint: true
-  stars: 451
+  stars: 454
   last_push: '2026-04-16'
   archived: false
   source: seed
@@ -2970,6 +2970,41 @@
   source: github-search
   added: '2026-11-23'
   score: 7
+- id: github:mdozmorov/brain_genomic_data
+  name: Brain_genomic_data
+  url: https://github.com/mdozmorov/Brain_genomic_data
+  status: candidate
+  category: general
+  description: Brain-related -omics data
+  platforms:
+  - MERFISH/MERSCOPE
+  paper:
+    doi: 10.1101/2022.10.26.513573
+    title: 'The BRAIN Initiative Cell Census Network Data Ecosystem: A User’s Guide'
+    year: 2022
+    preprint: true
+  stars: 28
+  last_push: '2026-03-21'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:xiaoyeye/ccst
+  name: CCST
+  url: https://github.com/xiaoyeye/CCST
+  status: candidate
+  category: general
+  description: Cell clustering for spatial transcriptomics data with graph neural network
+  language: Python
+  platforms:
+  - MERFISH/MERSCOPE
+  - seqFISH
+  stars: 67
+  last_push: '2023-03-31'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:digitalcytometry/ecotyper
   name: ecotyper
   url: https://github.com/digitalcytometry/ecotyper
@@ -3013,6 +3048,21 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: github:dr-michael-haley/imcanalysis
+  name: imcanalysis
+  url: https://github.com/dr-michael-haley/imcanalysis
+  status: candidate
+  category: general
+  description: This is a pipeline for analysing high-dimensional tissue data in a HPC environment. It includes tools for analysing IMC data in the Scanpy ecosystem, but also several image-based analysis tools. Currently, most of the tools are designed to work with IMC data, but most should be adaptable to other modalities.
+  language: Jupyter Notebook
+  platforms:
+  - MERFISH/MERSCOPE
+  stars: 12
+  last_push: '2026-11-24'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:bhavaygg/instant
   name: InSTAnT
   url: https://github.com/bhavaygg/InSTAnT
@@ -3044,6 +3094,21 @@
   source: github-search
   added: '2026-11-23'
   score: 8
+- id: github:qukunlab/spacel
+  name: SPACEL
+  url: https://github.com/QuKunLab/SPACEL
+  status: candidate
+  category: general
+  language: Python
+  platforms:
+  - MERFISH/MERSCOPE
+  - STARmap
+  stars: 66
+  last_push: '2024-07-23'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:abuendia/spatial-prop
   name: spatial-prop
   url: https://github.com/abuendia/spatial-prop
@@ -3113,7 +3178,7 @@
   score: 8
 - id: github:ma-compbio/steamboat
   name: Steamboat
-  url: https://github.com/ma-compbio/Steamboat
+  url: https://github.com/ma-compbio-lab/Steamboat
   status: candidate
   category: general
   description: Steamboat is an interpretable framework to study multiscale cellular interactions in tissues
@@ -3122,10 +3187,26 @@
   - CosMx
   - MERFISH/MERSCOPE
   stars: 11
-  last_push: '2026-11-14'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-23'
+  score: 8
+- id: github:ma-compbio-lab/steamboat
+  name: Steamboat
+  url: https://github.com/ma-compbio-lab/Steamboat
+  status: candidate
+  category: general
+  description: An interpretable AI framework for uncovering multiscale cellular interactions and predicting spatial perturbation responses in tissues.
+  language: Jupyter Notebook
+  platforms:
+  - CosMx
+  - MERFISH/MERSCOPE
+  stars: 11
+  last_push: '2026-11-30'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
   score: 8
 - id: github:felixillion/unumlocalia
   name: UnumLocalia
@@ -3156,7 +3237,7 @@
   language: C++
   platforms:
   - Xenium
-  stars: 1906
+  stars: 1908
   last_push: '2026-10-23'
   archived: false
   source: github-search
@@ -3193,6 +3274,40 @@
   source: github-search
   added: '2026-11-23'
   score: 7
+- id: github:navinlabcode/copykat_python
+  name: Copykat_python
+  url: https://github.com/navinlabcode/Copykat_python
+  status: candidate
+  category: pipelines
+  description: The Copykat re-write in Python
+  language: Python
+  platforms:
+  - Xenium
+  stars: 12
+  last_push: '2026-09-15'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:yoseflab/csde
+  name: csde
+  url: https://github.com/YosefLab/csde
+  status: candidate
+  category: pipelines
+  language: Python
+  platforms:
+  - MERFISH/MERSCOPE
+  paper:
+    doi: 10.64898/2026.01.15.699786
+    title: Mitigating Bias in Spatial Transcriptomic Pipelines via Human Feedback
+    year: 2026
+    preprint: true
+  stars: 12
+  last_push: '2026-09-01'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:bbquercus/efishent
   name: eFISHent
   url: https://github.com/BBQuercus/eFISHent
@@ -3204,7 +3319,7 @@
   - MERFISH/MERSCOPE
   - smFISH
   stars: 14
-  last_push: '2026-11-21'
+  last_push: '2026-11-25'
   archived: false
   source: github-search
   added: '2026-11-09'
@@ -3224,6 +3339,35 @@
   source: github-search
   added: '2026-11-09'
   score: 9
+- id: github:yang-era/graphpca-turbo
+  name: GraphPCA-Turbo
+  url: https://github.com/YANG-ERA/GraphPCA-Turbo
+  status: candidate
+  category: pipelines
+  description: Scalable graph-regularized dimension reduction for million-cell and multi-section spatial transcriptomics via GraphPCA-Turbo
+  language: Python
+  platforms:
+  - MERFISH/MERSCOPE
+  stars: 13
+  last_push: '2026-08-13'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:wu-yc/labclaw
+  name: LabClaw
+  url: https://github.com/wu-yc/LabClaw
+  status: candidate
+  category: pipelines
+  description: LabClaw – Operating Layer for LabOS (Stanford-Princeton AI Co-Scientists)
+  platforms:
+  - MERFISH/MERSCOPE
+  stars: 1071
+  last_push: '2026-03-19'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:mdbabumiamssm/llms-universal-life-science-and-clinical-skills-
   name: LLMs-Universal-Life-Science-and-Clinical-Skills-
   url: https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-
@@ -3234,11 +3378,26 @@
   - Xenium
   - MERFISH/MERSCOPE
   stars: 36
-  last_push: '2026-11-23'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-23'
   score: 7
+- id: github:zhuanglab/merfish_analysis
+  name: MERFISH_analysis
+  url: https://github.com/ZhuangLab/MERFISH_analysis
+  status: candidate
+  category: pipelines
+  description: Matlab software for the analysis of MERFISH data and the construction of MERFISH probes.
+  language: MATLAB
+  platforms:
+  - MERFISH/MERSCOPE
+  stars: 53
+  last_push: '2021-08-01'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:humancellatlas/metadata-schema
   name: metadata-schema
   url: https://github.com/HumanCellAtlas/metadata-schema
@@ -3270,7 +3429,7 @@
     year: 2024
     preprint: false
   stars: 30
-  last_push: '2026-11-20'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-23'
@@ -3399,6 +3558,21 @@
   source: github-search
   added: '2026-11-23'
   score: 7
+- id: github:sunericd/spatialagingclock
+  name: SpatialAgingClock
+  url: https://github.com/sunericd/SpatialAgingClock
+  status: candidate
+  category: pipelines
+  language: Python
+  platforms:
+  - MERFISH/MERSCOPE
+  - STARmap
+  stars: 28
+  last_push: '2025-04-09'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:computational-morphogenomics-group/tensionmap
   name: TensionMap
   url: https://github.com/Computational-Morphogenomics-Group/TensionMap
@@ -3415,7 +3589,7 @@
     title: A computational pipeline for spatial mechano-transcriptomics
     year: 2023
     preprint: true
-  stars: 21
+  stars: 22
   last_push: '2023-11-06'
   archived: false
   source: github-search
@@ -3438,7 +3612,7 @@
     year: 2026
     preprint: true
   stars: 10
-  last_push: '2026-11-20'
+  last_push: '2026-11-25'
   archived: false
   source: github-search
   added: '2026-11-09'
@@ -3458,7 +3632,7 @@
     year: 2025
     preprint: true
   stars: 31
-  last_push: '2026-11-20'
+  last_push: '2026-11-25'
   archived: false
   source: github-search
   added: '2026-11-23'
@@ -3493,7 +3667,7 @@
   language: R
   platforms:
   - Xenium
-  stars: 166
+  stars: 167
   last_push: '2026-10-27'
   archived: false
   source: github-search
@@ -3510,11 +3684,40 @@
   - Xenium
   - MERFISH/MERSCOPE
   stars: 17
-  last_push: '2026-11-21'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: github:patchouli-m/sequencingcancerfinder
+  name: SequencingCancerFinder
+  url: https://github.com/Patchouli-M/SequencingCancerFinder
+  status: candidate
+  category: io
+  language: Python
+  platforms:
+  - MERFISH/MERSCOPE
+  stars: 45
+  last_push: '2025-05-23'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
+- id: github:10xgenomics/analysis_guides
+  name: analysis_guides
+  url: https://github.com/10XGenomics/analysis_guides
+  status: candidate
+  category: viewers
+  description: 10x Genomics analysis guides files
+  language: Jupyter Notebook
+  platforms:
+  - Xenium
+  stars: 49
+  last_push: '2026-11-11'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:broadinstitute/celldega
   name: celldega
   url: https://github.com/broadinstitute/celldega
@@ -3530,7 +3733,7 @@
     year: 2026
     preprint: true
   stars: 84
-  last_push: '2026-11-23'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-09'
@@ -3554,6 +3757,26 @@
   archived: false
   source: europepmc
   added: '2026-11-23'
+- id: github:tangwen-qian/dailyarxiv
+  name: DailyArXiv
+  url: https://github.com/tangwen-qian/DailyArXiv
+  status: candidate
+  category: viewers
+  language: Python
+  platforms:
+  - Xenium
+  - CosMx
+  paper:
+    doi: 10.48550/arxiv.2611.06811
+    title: Evolutionary Design of Interpretable Spatial Descriptors for Structure-Property Relationship Discovery
+    year: 2026
+    preprint: true
+  stars: 62
+  last_push: '2026-11-05'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:multifish/easi-fish
   name: EASI-FISH
   url: https://github.com/multiFISH/EASI-FISH
@@ -3572,6 +3795,21 @@
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: github:molecularcartography/ili
+  name: ili
+  url: https://github.com/MolecularCartography/ili
+  status: candidate
+  category: viewers
+  description: Web-based software for visualization of molecular maps in 2D and 3D
+  language: JavaScript
+  platforms:
+  - Molecular Cartography
+  stars: 28
+  last_push: '2023-07-31'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:mlbio-epfl/luna
   name: LUNA
   url: https://github.com/mlbio-epfl/LUNA
@@ -3587,6 +3825,25 @@
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: github:azizilab/lynx
+  name: Lynx
+  url: https://github.com/azizilab/Lynx
+  status: candidate
+  category: viewers
+  language: Python
+  platforms:
+  - Xenium
+  paper:
+    doi: 10.64898/2026.07.09.737574
+    title: 'LYNX: a deep generative model for linking spatial dynamics and cell interactions in multimodal spatial data'
+    year: 2026
+    preprint: true
+  stars: 13
+  last_push: '2026-11-24'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:ckmah/milume
   name: milume
   url: https://github.com/ckmah/milume
@@ -3597,8 +3854,8 @@
   platforms:
   - Xenium
   - CosMx
-  stars: 33
-  last_push: '2026-11-23'
+  stars: 34
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-16'
@@ -3623,6 +3880,40 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: github:beliveau-lab/paintshop_resources
+  name: PaintSHOP_resources
+  url: https://github.com/beliveau-lab/PaintSHOP_resources
+  status: candidate
+  category: viewers
+  description: A collection of downloadable resources accompanying the PaintSHOP application.
+  platforms:
+  - MERFISH/MERSCOPE
+  paper:
+    doi: 10.1101/2020.07.05.188797
+    title: PaintSHOP enables the interactive design of transcriptome- and genome-scale oligonucleotide FISH experiments
+    year: 2020
+    preprint: true
+  stars: 12
+  last_push: '2024-02-21'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:wangpeng-lab/scgco
+  name: scGCO
+  url: https://github.com/WangPeng-Lab/scGCO
+  status: candidate
+  category: viewers
+  description: Single-cell Graph Cuts Optimization
+  language: Jupyter Notebook
+  platforms:
+  - MERFISH/MERSCOPE
+  stars: 17
+  last_push: '2024-04-27'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:mdozmorov/schic_notes
   name: scHiC_notes
   url: https://github.com/mdozmorov/scHiC_notes
@@ -3654,7 +3945,7 @@
   - MERFISH/MERSCOPE
   - seqFISH
   stars: 11
-  last_push: '2026-11-16'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-23'
@@ -3762,12 +4053,49 @@
   platforms:
   - Xenium
   - MERFISH/MERSCOPE
-  stars: 41
+  stars: 46
   last_push: '2026-11-19'
   archived: false
   source: github-search
   added: '2026-11-23'
   score: 12
+- id: github:murti-abhishek/spatialxgene
+  name: spatialxgene
+  url: https://github.com/murti-abhishek/spatialxgene
+  status: candidate
+  category: viewers
+  description: Interactive spatial transcriptomics viewer for h5ad files
+  language: Python
+  platforms:
+  - Xenium
+  stars: 16
+  last_push: '2026-11-18'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:single-cell-genomics-group-cnag-crg/st-analysis
+  name: ST-analysis
+  url: https://github.com/Single-Cell-Genomics-Group-CNAG-CRG/ST-analysis
+  status: candidate
+  category: viewers
+  description: General notes and resources on how to analyze Spatial Transcriptomics data
+  language: HTML
+  platforms:
+  - MERFISH/MERSCOPE
+  - STARmap
+  - ISS
+  paper:
+    doi: 10.1101/619197
+    title: 'Spaniel: analysis and interactive sharing of Spatial Transcriptomics data'
+    year: 2019
+    preprint: true
+  stars: 12
+  last_push: '2023-06-20'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:bgi-qingdao/vt3d
   name: VT3D
   url: https://github.com/BGI-Qingdao/VT3D
@@ -3926,7 +4254,7 @@
   language: Jupyter Notebook
   platforms:
   - Xenium
-  stars: 23
+  stars: 24
   last_push: '2026-09-13'
   archived: false
   source: github-search
@@ -3991,6 +4319,39 @@
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: doi:10.3791/74227
+  name: Optimized Tissue Microarray for In Situ Characterization of Central Ne
+  url: https://doi.org/10.3791/74227
+  status: candidate
+  category: segmentation
+  description: Optimized Tissue Microarray for In Situ Characterization of Central Nervous System Tumors Using a Spatial Transcriptomics Platform
+  platforms:
+  - Xenium
+  paper:
+    doi: 10.3791/74227
+    title: Optimized Tissue Microarray for In Situ Characterization of Central Nervous System Tumors Using a Spatial Transcriptomics Platform
+    year: 2026
+    preprint: false
+  source: europepmc
+  added: '2026-11-30'
+  note: no code repository found yet
+- id: github:roshan1992/redefish
+  name: RedeFISH
+  url: https://github.com/Roshan1992/RedeFISH
+  status: candidate
+  category: segmentation
+  language: Jupyter Notebook
+  paper:
+    doi: 10.34133/research.1304
+    title: Cell Segmentation as Strategic Decision Making
+    year: 2026
+    preprint: false
+  stars: 11
+  last_push: '2026-06-01'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:dpeerlab/segger
   name: segger
   url: https://github.com/dpeerlab/segger
@@ -4001,7 +4362,7 @@
   platforms:
   - Xenium
   stars: 31
-  last_push: '2026-11-20'
+  last_push: '2026-11-24'
   archived: false
   source: github-search
   added: '2026-11-23'
@@ -4023,6 +4384,23 @@
   source: github-search
   added: '2026-11-23'
   score: 8
+- id: doi:10.64898/2026.11.23.768697
+  name: ELLA-mix
+  url: https://doi.org/10.64898/2026.11.23.768697
+  status: candidate
+  category: subcellular
+  description: 'ELLA-mix: Detecting Cell-to-Cell Heterogeneity in Subcellular RNA Localization'
+  platforms:
+  - Xenium
+  - seqFISH
+  paper:
+    doi: 10.64898/2026.11.23.768697
+    title: 'ELLA-mix: Detecting Cell-to-Cell Heterogeneity in Subcellular RNA Localization'
+    year: 2026
+    preprint: true
+  source: europepmc
+  added: '2026-11-30'
+  note: no code repository found yet
 - id: github:terminatorj/spatialformer
   name: Spatialformer
   url: https://github.com/TerminatorJ/Spatialformer
@@ -4039,6 +4417,20 @@
   source: github-search
   added: '2026-11-23'
   score: 8
+- id: github:ning2978/codex-omics-skills
+  name: codex-omics-skills
+  url: https://github.com/ning2978/codex-omics-skills
+  status: candidate
+  category: qc
+  language: Python
+  platforms:
+  - Xenium
+  stars: 56
+  last_push: '2026-11-02'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:heylf/spoqc
   name: spoQC
   url: https://github.com/heylf/spoQC
@@ -4049,7 +4441,7 @@
   platforms:
   - Xenium
   stars: 16
-  last_push: '2026-11-13'
+  last_push: '2026-11-27'
   archived: false
   source: github-search
   added: '2026-11-09'
@@ -4068,7 +4460,7 @@
     title: Cellpin enables reference-based imputation and denoising of spatial transcriptomes
     year: 2026
     preprint: true
-  stars: 20
+  stars: 21
   last_push: '2026-11-04'
   archived: false
   source: github-search
@@ -4109,6 +4501,24 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: doi:10.64898/2026.11.24.751906
+  name: Syndri
+  url: https://doi.org/10.64898/2026.11.24.751906
+  status: candidate
+  category: normalization
+  description: 'Syndri: Context-aware removal of transcript spillover in imaging-based spatial transcriptomics'
+  platforms:
+  - Xenium
+  - CosMx
+  - MERFISH/MERSCOPE
+  paper:
+    doi: 10.64898/2026.11.24.751906
+    title: 'Syndri: Context-aware removal of transcript spillover in imaging-based spatial transcriptomics'
+    year: 2026
+    preprint: true
+  source: europepmc
+  added: '2026-11-30'
+  note: no code repository found yet
 - id: doi:10.64898/2026.10.15.759369
   name: BiNVaST
   url: https://doi.org/10.64898/2026.10.15.759369
@@ -4134,11 +4544,30 @@
   description: Automatically annotate cell types, consistently across samples.
   language: Python
   stars: 30
-  last_push: '2026-11-16'
+  last_push: '2026-11-23'
   archived: false
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: github:tebaldilab/cellmarkeraccordion
+  name: cellmarkeraccordion
+  url: https://github.com/TebaldiLab/cellmarkeraccordion
+  status: candidate
+  category: annotation
+  language: R
+  platforms:
+  - MERFISH/MERSCOPE
+  paper:
+    doi: 10.1038/s41467-025-60900-4
+    title: 'Cell Marker Accordion: interpretable single-cell and spatial omics annotation in health and disease'
+    year: 2025
+    preprint: false
+  stars: 21
+  last_push: '2026-11-26'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:plobb/celltype-agent
   name: celltype-agent
   url: https://github.com/plobb/celltype-agent
@@ -4168,7 +4597,7 @@
     title: 'Insitutype: likelihood-based cell typing for single cell spatial transcriptomics'
     year: 2022
     preprint: true
-  stars: 39
+  stars: 40
   last_push: '2025-01-24'
   archived: false
   source: github-search
@@ -4183,12 +4612,27 @@
   language: R
   platforms:
   - seqFISH
-  stars: 43
+  stars: 44
   last_push: '2025-11-18'
   archived: false
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: github:xryanglab/deeplinc
+  name: DeepLinc
+  url: https://github.com/xryanglab/DeepLinc
+  status: candidate
+  category: annotation
+  description: De novo reconstruction of cell interaction landscapes from single-cell spatial transcriptome data
+  language: Python
+  platforms:
+  - seqFISH
+  stars: 21
+  last_push: '2022-10-11'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:cafferychen777/flashdeconv
   name: flashdeconv
   url: https://github.com/cafferychen777/flashdeconv
@@ -4209,6 +4653,63 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: github:ma-compbio/gage-seq
+  name: GAGE-seq
+  url: https://github.com/ma-compbio/GAGE-seq
+  status: candidate
+  category: annotation
+  description: Data processing and analysis workflow for GAGE-seq, a coassay of single-cell HiC and single-cell RNA-seq
+  language: Jupyter Notebook
+  platforms:
+  - MERFISH/MERSCOPE
+  paper:
+    doi: 10.1038/s41588-022-01256-z
+    title: SpiceMix enables integrative single-cell spatial modeling of cell identity
+    year: 2023
+    preprint: false
+  stars: 16
+  last_push: '2025-10-06'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:rebeccasakko/hippocampus-xenium-analysis
+  name: hippocampus-xenium-analysis
+  url: https://github.com/rebeccasakko/hippocampus-xenium-analysis
+  status: candidate
+  category: annotation
+  description: Xenium spatial transcriptomics pipeline - hippocampus cell-type composition, Abisambra lab
+  language: R
+  platforms:
+  - Xenium
+  paper:
+    doi: 10.64898/2026.11.24.768995
+    title: Separating robust from fragile cell-type changes in spatial transcriptomics using  screening label uncertainty to identify composition effects
+    year: 2026
+    preprint: true
+  stars: 1
+  last_push: '2026-11-24'
+  archived: false
+  source: europepmc
+  added: '2026-11-30'
+- id: doi:10.64898/2026.11.18.767106
+  name: NovAST
+  url: https://doi.org/10.64898/2026.11.18.767106
+  status: candidate
+  category: annotation
+  description: 'NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics'
+  platforms:
+  - Xenium
+  - CosMx
+  - MERFISH/MERSCOPE
+  paper:
+    doi: 10.64898/2026.11.18.767106
+    title: 'NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics'
+    year: 2026
+    preprint: true
+  source: europepmc
+  added: '2026-11-30'
+  note: no code repository found yet
 - id: github:fregu856/papers
   name: papers
   url: https://github.com/fregu856/papers
@@ -4223,11 +4724,27 @@
     year: 2024
     preprint: true
   stars: 415
-  last_push: '2026-11-17'
+  last_push: '2026-11-29'
   archived: false
   source: github-search
   added: '2026-11-16'
   score: 8
+- id: github:quon-titative-biology/scprojection
+  name: scProjection
+  url: https://github.com/quon-titative-biology/scProjection
+  status: candidate
+  category: annotation
+  description: Projecting RNA measurements onto single cell atlases to extract cell type-specific expression profiles using scProjection
+  language: Python
+  platforms:
+  - MERFISH/MERSCOPE
+  - smFISH
+  stars: 16
+  last_push: '2023-08-28'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: doi:10.64898/2026.11.16.763092
   name: SpaceMACE
   url: https://doi.org/10.64898/2026.11.16.763092
@@ -4303,6 +4820,38 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: github:whirlfirst/stem
+  name: STEM
+  url: https://github.com/WhirlFirst/STEM
+  status: candidate
+  category: imputation
+  description: A Method for Mapping Single-cell and Spatial Transcriptomics Data with Transfer Learning
+  language: Jupyter Notebook
+  platforms:
+  - seqFISH
+  stars: 13
+  last_push: '2023-11-17'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: doi:10.64898/2026.11.16.767062
+  name: An interpretable framework for decoding transcriptomic foundation mode
+  url: https://doi.org/10.64898/2026.11.16.767062
+  status: candidate
+  category: domains
+  description: An interpretable framework for decoding transcriptomic foundation models
+  platforms:
+  - Xenium
+  - CosMx
+  paper:
+    doi: 10.64898/2026.11.16.767062
+    title: An interpretable framework for decoding transcriptomic foundation models
+    year: 2026
+    preprint: true
+  source: europepmc
+  added: '2026-11-30'
+  note: no code repository found yet
 - id: github:sggao/celllens
   name: celllens
   url: https://github.com/sggao/celllens
@@ -4401,6 +4950,25 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: github:ystlab/nichetrans
+  name: NicheTrans
+  url: https://github.com/YSTLab/NicheTrans
+  status: candidate
+  category: domains
+  language: Jupyter Notebook
+  platforms:
+  - STARmap
+  paper:
+    doi: 10.1038/s41592-026-03153-3
+    title: 'NicheTrans: spatial-aware cross-omics translation'
+    year: 2026
+    preprint: false
+  stars: 10
+  last_push: '2026-09-15'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:digvijayky/nicheverse
   name: nicheverse
   url: https://github.com/digvijayky/nicheverse
@@ -4438,6 +5006,26 @@
   source: github-search
   added: '2026-11-16'
   score: 8
+- id: github:tencentailabhealthcare/sotip
+  name: SOTIP
+  url: https://github.com/TencentAILabHealthcare/SOTIP
+  status: candidate
+  category: domains
+  language: Jupyter Notebook
+  platforms:
+  - seqFISH
+  - smFISH
+  paper:
+    doi: 10.1038/s41467-022-34867-5
+    title: SOTIP is a versatile method for microenvironment modeling with spatial omics data
+    year: 2022
+    preprint: false
+  stars: 11
+  last_push: '2022-11-29'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: doi:10.21203/rs.3.rs-11482224/v1
   name: SpaCoDA
   url: https://doi.org/10.21203/rs.3.rs-11482224/v1
@@ -4493,7 +5081,7 @@
     title: Integrating gene expression, spatial location and histology to identify spatial domains and spatially variable genes by graph convolutional network
     year: 2020
     preprint: true
-  stars: 265
+  stars: 266
   last_push: '2026-02-09'
   archived: false
   source: github-search
@@ -4515,6 +5103,21 @@
   source: github-search
   added: '2026-11-23'
   score: 7
+- id: github:li-xinqi/spatialzoomer
+  name: SpatialZoomer
+  url: https://github.com/Li-Xinqi/SpatialZoomer
+  status: candidate
+  category: domains
+  language: Jupyter Notebook
+  platforms:
+  - Xenium
+  - MERFISH/MERSCOPE
+  stars: 15
+  last_push: '2026-07-22'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:eduph/spsheaf
   name: spSheaf
   url: https://github.com/EduPH/spSheaf
@@ -4535,6 +5138,21 @@
   source: europepmc
   added: '2026-11-16'
   note: repo matched to paper by name only - check it is the right one
+- id: github:nayu0419/stmmr
+  name: stMMR
+  url: https://github.com/nayu0419/stMMR
+  status: candidate
+  category: domains
+  description: stMMR
+  language: Jupyter Notebook
+  platforms:
+  - CosMx
+  stars: 12
+  last_push: '2024-10-01'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:c0nc/taichi
   name: TAICHI
   url: https://github.com/C0nc/TAICHI
@@ -4629,7 +5247,7 @@
     title: Reconstructing True 3D Spatial Omics at Single-Cell Resolution
     year: 2026
     preprint: true
-  stars: 24
+  stars: 25
   last_push: '2026-11-06'
   archived: false
   source: github-search
@@ -4742,7 +5360,7 @@
     year: 2025
     preprint: true
   stars: 23
-  last_push: '2026-11-23'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-09'
@@ -4762,7 +5380,7 @@
     year: 2025
     preprint: true
   stars: 24
-  last_push: '2025-10-28'
+  last_push: '2026-11-28'
   archived: false
   source: github-search
   added: '2026-11-16'
@@ -4781,7 +5399,7 @@
     title: Distinctive Image Features from Scale-Invariant Keypoints
     year: 2004
     preprint: false
-  stars: 0
+  stars: 1
   last_push: '2026-10-13'
   archived: false
   source: github-search
@@ -4801,7 +5419,7 @@
     title: Distinctive Image Features from Scale-Invariant Keypoints
     year: 2004
     preprint: false
-  stars: 13
+  stars: 14
   last_push: '2026-10-13'
   archived: false
   source: github-search
@@ -4821,7 +5439,7 @@
     year: 2026
     preprint: false
   stars: 31
-  last_push: '2026-11-20'
+  last_push: '2026-11-30'
   archived: false
   source: github-search
   added: '2026-11-23'
@@ -4862,6 +5480,23 @@
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: github:junma11/ml-srt
+  name: ML-SRT
+  url: https://github.com/JunMa11/ML-SRT
+  status: candidate
+  category: integration
+  description: 'Machine learning methods for spatially resolved transcriptomics with histology images: a collection of related resources.'
+  paper:
+    doi: 10.1101/2021.12.07.471629
+    title: Scalable image-based visualization and alignment of spatial transcriptomics datasets
+    year: 2021
+    preprint: true
+  stars: 10
+  last_push: '2022-03-22'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:jianhuupenn/morphlink
   name: MorphLink
   url: https://github.com/jianhuupenn/MorphLink
@@ -4884,6 +5519,22 @@
   source: github-search
   added: '2026-11-23'
   score: 8
+- id: github:yaosicong1999/pharaoh
+  name: PHARAOH
+  url: https://github.com/yaosicong1999/PHARAOH
+  status: candidate
+  category: integration
+  description: 'PHARAOH: cross-modality alignment of spatial transcriptomics, multiplexed imaging and histology. Automatic, GPU-free whole-slide registration of DAPI/DNA and H&E images from Xenium, CosMx, Orion, CODEX, CyCIF and related platforms.'
+  language: Python
+  platforms:
+  - Xenium
+  - CosMx
+  stars: 10
+  last_push: '2026-11-19'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 8
 - id: github:peng-lab/phoenix
   name: phoenix
   url: https://github.com/peng-lab/phoenix
@@ -4898,7 +5549,7 @@
     title: Pan-cancer virtual spatial transcriptomics from routine histology with Phoenix
     year: 2026
     preprint: true
-  stars: 42
+  stars: 43
   last_push: '2026-10-30'
   archived: false
   source: github-search
@@ -4954,7 +5605,7 @@
     title: 'Space-map: 3D single-cell atlas reconstruction from serial sections'
     year: 2026
     preprint: false
-  stars: 6
+  stars: 8
   last_push: '2026-11-21'
   archived: false
   source: europepmc
@@ -4983,6 +5634,22 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: doi:10.64898/2026.11.24.768971
+  name: XenoType
+  url: https://doi.org/10.64898/2026.11.24.768971
+  status: candidate
+  category: integration
+  description: 'XenoType: Decoding cellular identity in breast cancer histology through molecular supervision'
+  platforms:
+  - Xenium
+  paper:
+    doi: 10.64898/2026.11.24.768971
+    title: 'XenoType: Decoding cellular identity in breast cancer histology through molecular supervision'
+    year: 2026
+    preprint: true
+  source: europepmc
+  added: '2026-11-30'
+  note: no code repository found yet
 - id: github:mahmoodlab/coral
   name: CORAL
   url: https://github.com/mahmoodlab/CORAL
@@ -4997,7 +5664,7 @@
     title: A Foundation Model for Spatial Proteomics
     year: 2025
     preprint: true
-  stars: 88
+  stars: 89
   last_push: '2026-08-28'
   archived: false
   source: github-search
@@ -5012,7 +5679,7 @@
   language: Python
   platforms:
   - Xenium
-  stars: 2082
+  stars: 2098
   last_push: '2026-11-20'
   archived: false
   source: github-search
@@ -5032,7 +5699,7 @@
     title: Evolutionary-scale prediction of atomic-level protein structure with a language model
     year: 2023
     preprint: false
-  stars: 1110
+  stars: 1113
   last_push: '2026-07-22'
   archived: false
   source: github-search
@@ -5047,8 +5714,8 @@
   language: Python
   platforms:
   - MERFISH/MERSCOPE
-  stars: 497
-  last_push: '2026-11-23'
+  stars: 499
+  last_push: '2026-11-29'
   archived: false
   source: github-search
   added: '2026-11-09'
@@ -5079,12 +5746,45 @@
   platforms:
   - Xenium
   - MERFISH/MERSCOPE
-  stars: 13
+  stars: 15
   last_push: '2026-11-02'
   archived: false
   source: github-search
   added: '2026-11-23'
   score: 8
+- id: github:nexgem/stp-bench
+  name: STP-Bench
+  url: https://github.com/NEXGEM/STP-Bench
+  status: candidate
+  category: foundation
+  language: Python
+  platforms:
+  - Xenium
+  paper:
+    doi: 10.64898/2026.06.19.26356060
+    title: 'DeepSpot-M: a multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology'
+    year: 2026
+    preprint: true
+  stars: 14
+  last_push: '2026-11-19'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:teichlab/celcomen
+  name: celcomen
+  url: https://github.com/Teichlab/celcomen
+  status: candidate
+  category: benchmarks
+  language: Jupyter Notebook
+  platforms:
+  - Xenium
+  stars: 32
+  last_push: '2026-04-15'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: doi:10.1007/s10142-026-02088-4
   name: Discovery-locked cross-platform evaluation of a cervical epithelial tr
   url: https://doi.org/10.1007/s10142-026-02088-4
@@ -5144,6 +5844,46 @@
   source: github-search
   added: '2026-11-09'
   score: 10
+- id: github:zjufanlab/srtbenchmark
+  name: SRTBenchmark
+  url: https://github.com/ZJUFanLab/SRTBenchmark
+  status: candidate
+  category: benchmarks
+  description: Benchmarking spatial clustering methods for spatial resolved transcriptomics
+  language: Jupyter Notebook
+  platforms:
+  - Xenium
+  - CosMx
+  - MERFISH/MERSCOPE
+  - seqFISH
+  - STARmap
+  paper:
+    doi: 10.1002/imt2.70084
+    title: A comprehensive benchmarking for spatially resolved transcriptomics clustering methods across variable technologies, organs, and replicates
+    year: 2025
+    preprint: false
+  stars: 11
+  last_push: '2025-09-29'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
+- id: github:leihouyeung/stdeconv_benchmark
+  name: STdeconv_benchmark
+  url: https://github.com/leihouyeung/STdeconv_benchmark
+  status: candidate
+  category: benchmarks
+  description: The benchmarking of spatial transcriptomics deconvolution methods
+  language: Jupyter Notebook
+  platforms:
+  - MERFISH/MERSCOPE
+  - seqFISH
+  stars: 35
+  last_push: '2023-02-24'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:moldia/xenium_benchmarking
   name: Xenium_benchmarking
   url: https://github.com/Moldia/Xenium_benchmarking
@@ -5158,7 +5898,7 @@
     title: Cellular architecture of evolving neuroinflammatory lesions and multiple sclerosis pathology
     year: 2024
     preprint: false
-  stars: 88
+  stars: 89
   last_push: '2026-04-10'
   archived: false
   source: github-search
@@ -5178,8 +5918,8 @@
     title: Three-dimensional virtual histology of the human hippocampus based on phase-contrast computed tomography
     year: 2021
     preprint: false
-  stars: 56
-  last_push: '2026-09-02'
+  stars: 58
+  last_push: '2026-11-24'
   archived: false
   source: github-search
   added: '2026-11-16'
@@ -5223,6 +5963,20 @@
   source: github-search
   added: '2026-11-23'
   score: 7
+- id: github:junma11/miccai-opensourcepapers
+  name: MICCAI-OpenSourcePapers
+  url: https://github.com/JunMa11/MICCAI-OpenSourcePapers
+  status: candidate
+  category: datasets
+  description: MICCAI 2019-2026 Open Source Papers
+  platforms:
+  - Xenium
+  stars: 1299
+  last_push: '2026-09-23'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 6
 - id: github:luffy03/microatlas
   name: MicroAtlas
   url: https://github.com/Luffy03/MicroAtlas
@@ -5243,6 +5997,22 @@
   source: github-search
   added: '2026-11-16'
   score: 9
+- id: github:sydneybiox/moleculeexperiment
+  name: MoleculeExperiment
+  url: https://github.com/SydneyBioX/MoleculeExperiment
+  status: candidate
+  category: datasets
+  language: R
+  platforms:
+  - Xenium
+  - CosMx
+  - MERFISH/MERSCOPE
+  stars: 13
+  last_push: '2024-05-29'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:jiekailab/polyomino
   name: Polyomino
   url: https://github.com/JiekaiLab/Polyomino
@@ -5284,6 +6054,26 @@
   source: github-search
   added: '2026-11-09'
   score: 9
+- id: github:hannshu/st_datasets
+  name: st_datasets
+  url: https://github.com/hannshu/st_datasets
+  status: candidate
+  category: datasets
+  description: This repository will continuously collect annotated spatial transcriptomic datasets. 本仓库将持续收集空间转录组数据集
+  language: Python
+  platforms:
+  - smFISH
+  paper:
+    doi: 10.1016/j.cell.2022.04.003
+    title: Spatiotemporal transcriptomic atlas of mouse organogenesis using DNA nanoball-patterned arrays
+    year: 2022
+    preprint: false
+  stars: 14
+  last_push: '2025-09-08'
+  archived: false
+  source: github-search
+  added: '2026-11-30'
+  score: 7
 - id: github:jefworks-lab/stcompare
   name: STcompare
   url: https://github.com/JEFworks-Lab/STcompare

@@ -3,7 +3,7 @@
 
 A curated, automatically updated list of software for **imaging-based (in situ) spatial transcriptomics**: 10x Genomics Xenium, Bruker/NanoString CosMx, Vizgen MERSCOPE and MERFISH, seqFISH, STARmap, in situ sequencing (ISS), Resolve Molecular Cartography and smFISH-based methods. Tools are grouped by analysis step. Sequencing-based methods (Visium, Stereo-seq, Slide-seq) are out of scope unless a tool also handles imaging-based data.
 
-![tools](https://img.shields.io/badge/tools-164-2b7bb9) ![awaiting review](https://img.shields.io/badge/awaiting%20review-130-e0a100) [![weekly discovery](https://github.com/amnahsiddiqa/imaging-spatial-tx-tools/actions/workflows/weekly-discovery.yml/badge.svg)](https://github.com/amnahsiddiqa/imaging-spatial-tx-tools/actions/workflows/weekly-discovery.yml)
+![tools](https://img.shields.io/badge/tools-164-2b7bb9) ![awaiting review](https://img.shields.io/badge/awaiting%20review-177-e0a100) [![weekly discovery](https://github.com/amnahsiddiqa/imaging-spatial-tx-tools/actions/workflows/weekly-discovery.yml/badge.svg)](https://github.com/amnahsiddiqa/imaging-spatial-tx-tools/actions/workflows/weekly-discovery.yml)
 
 Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/medRxiv) for new tools and opens a pull request with the hits for review ([how it works](#how-this-list-is-maintained)).
 
@@ -33,7 +33,7 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 - [Benchmarks & Simulators](#benchmarks--simulators) (4)
 - [Datasets & Atlases](#datasets--atlases) (3)
 - [Guides, Tutorials & Reviews](#guides-tutorials--reviews) (4)
-- [Awaiting review](#awaiting-review) (130)
+- [Awaiting review](#awaiting-review) (177)
 - [How this list is maintained](#how-this-list-is-maintained)
 
 ## General Frameworks & Toolkits
@@ -41,13 +41,13 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
 | [CellScopes.jl](https://github.com/HaojiaWu/CellScopes.jl) | Julia | Xenium, MERFISH/MERSCOPE, seqFISH, STARmap, ISS | A Julia package for single cell and spatial data analysis | [Paper 2024](https://doi.org/10.1038/s41467-024-45752-8) | 47 |
-| [Giotto](https://github.com/giotto-suite/Giotto) | R | CosMx, MERFISH/MERSCOPE, seqFISH, STARmap, smFISH | Spatial omics analysis toolbox | [Preprint 2023](https://doi.org/10.1101/2023.11.26.568752) | 396 |
+| [Giotto](https://github.com/giotto-suite/Giotto) | R | CosMx, MERFISH/MERSCOPE, seqFISH, STARmap, smFISH | Spatial omics analysis toolbox | [Preprint 2023](https://doi.org/10.1101/2023.11.26.568752) | 400 |
 | [SCIMAP](https://github.com/labsyspharm/scimap) | Python |  | Spatial Single-Cell Analysis Toolkit | [Paper 2024](https://doi.org/10.21105/joss.06604) | 116 |
-| [scvi-tools (incl. resolVI)](https://github.com/scverse/scvi-tools) | Python |  | Deep probabilistic analysis of single-cell and spatial omics data | [Paper 2022](https://doi.org/10.1038/s41587-021-01206-w) | 1734 |
-| [Seurat](https://github.com/satijalab/seurat) | R |  | R toolkit for single cell genomics | [Paper 2023](https://doi.org/10.1038/s41587-023-01767-y) | 2819 |
+| [scvi-tools (incl. resolVI)](https://github.com/scverse/scvi-tools) | Python |  | Deep probabilistic analysis of single-cell and spatial omics data | [Paper 2022](https://doi.org/10.1038/s41587-021-01206-w) | 1738 |
+| [Seurat](https://github.com/satijalab/seurat) | R |  | R toolkit for single cell genomics | [Paper 2023](https://doi.org/10.1038/s41587-023-01767-y) | 2822 |
 | [SpaLP](https://github.com/dbjzs/SpaLP) | Python | Xenium, CosMx, STARmap | A lightweight, ultrafast and general embedding framework for large-scale spatial omics data | [Preprint 2026](https://doi.org/10.64898/2026.02.04.703814) | 37 |
-| [SpatialExperiment](https://github.com/drighelli/SpatialExperiment) | R |  | Bioconductor S4 class for storing and handling spatially resolved transcriptomics data | [Paper 2022](https://doi.org/10.1093/bioinformatics/btac299) | 74 |
-| [Squidpy](https://github.com/scverse/squidpy) | Python | Xenium | Spatial Single Cell Analysis in Python | [Paper 2022](https://doi.org/10.1038/s41592-021-01358-2) | 616 |
+| [SpatialExperiment](https://github.com/drighelli/SpatialExperiment) | R |  | Bioconductor S4 class for storing and handling spatially resolved transcriptomics data | [Paper 2022](https://doi.org/10.1093/bioinformatics/btac299) | 77 |
+| [Squidpy](https://github.com/scverse/squidpy) | Python | Xenium | Spatial Single Cell Analysis in Python | [Paper 2022](https://doi.org/10.1038/s41592-021-01358-2) | 618 |
 | [truecell](https://github.com/GenomicAI/truecell) | Python | Xenium, CosMx, MERFISH/MERSCOPE | Pure-Python port of Seurat (v5) — single-cell RNA-seq and spatial transcriptomics analysis (Xenium/Visium/CosMx), built on NumPy/SciPy/AnnData. | [Paper 2023](https://doi.org/10.1038/s41587-023-01767-y) | 16 |
 | [Voyager](https://github.com/pachterlab/voyager) | R | Xenium, CosMx, MERFISH/MERSCOPE | From geospatial to spatial -omics | [Preprint 2023](https://doi.org/10.1101/2023.07.20.549945) | 107 |
 
@@ -69,7 +69,7 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
-| [SpatialData](https://github.com/scverse/spatialdata) | Python |  | An open and interoperable data framework for spatial omics data | [Paper 2024](https://doi.org/10.1038/s41592-024-02212-x) | 408 |
+| [SpatialData](https://github.com/scverse/spatialdata) | Python |  | An open and interoperable data framework for spatial omics data | [Paper 2024](https://doi.org/10.1038/s41592-024-02212-x) | 412 |
 | [spatialdata-io](https://github.com/scverse/spatialdata-io) | Python | Xenium, CosMx, MERFISH/MERSCOPE, seqFISH | Readers that load Xenium, CosMx, MERSCOPE, Molecular Cartography and other outputs into SpatialData objects | [Paper 2024](https://doi.org/10.1038/s41592-024-02212-x) | 108 |
 | [SpatialExperimentIO](https://github.com/estellad/SpatialExperimentIO) | R | Xenium, CosMx, MERFISH/MERSCOPE, seqFISH, STARmap | Read in Xenium, CosMx, Vizgen, STARmap PLUS, seqFISH data as Spatial or SingleCell Experiment object. |  | 20 |
 | [SpatialFeatureExperiment](https://github.com/pachterlab/SpatialFeatureExperiment) | R | Xenium, CosMx, MERFISH/MERSCOPE | Extension of SpatialExperiment with sf | [Preprint 2023](https://doi.org/10.1101/2023.07.20.549945) | 59 |
@@ -82,19 +82,19 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | [cellxgene_VIP](https://github.com/interactivereport/cellxgene_VIP) | Jupyter Notebook | CosMx | Enables cellxgene to generate violin, stacked violin, stacked bar, heatmap, volcano, embedding, dot, track, density, 2D density, sankey and dual-gene plot in high-resolution SVG/PNG format. It also performs differential… | [Preprint 2020](https://doi.org/10.1101/2020.08.28.270652) | 165 |
 | [cirrocumulus](https://github.com/lilab-bcb/cirrocumulus) | JavaScript | Xenium, MERFISH/MERSCOPE | Bring your single-cell data to life |  | 102 |
 | [napari-spatialdata](https://github.com/scverse/napari-spatialdata) | Python |  | Interactive visualization of spatial omics data | [Paper 2024](https://doi.org/10.1038/s41592-024-02212-x) | 92 |
-| [QuPath](https://github.com/qupath/qupath) | Java |  | QuPath - Open-source bioimage analysis for research | [Paper 2017](https://doi.org/10.1038/s41598-017-17204-5) | 1479 |
-| [rakaia](https://github.com/camlab-bioml/rakaia) | Python | Xenium, CosMx | Scalable spatial omics in the browser for hundreds of samples at once \| 10x, IMC, IF, H&E, CosMX, & more \| https://rakaia.io/ |  | 73 |
+| [QuPath](https://github.com/qupath/qupath) | Java |  | QuPath - Open-source bioimage analysis for research | [Paper 2017](https://doi.org/10.1038/s41598-017-17204-5) | 1480 |
+| [rakaia](https://github.com/camlab-bioml/rakaia) | Python | Xenium, CosMx | Scalable spatial omics in the browser for hundreds of samples at once \| 10x, IMC, IF, H&E, CosMX, & more \| https://rakaia.io/ |  | 74 |
 | [samui](https://github.com/chaichontat/samui) | TypeScript | MERFISH/MERSCOPE | A performant scientific image visualization system. | [Preprint 2023](https://doi.org/10.1101/2023.01.28.525943) | 37 |
 | [spatialdata-plot](https://github.com/scverse/spatialdata-plot) | Python |  | Static plotting for spatialdata | [Paper 2024](https://doi.org/10.1038/s41592-024-02212-x) | 89 |
-| [TissUUmaps](https://github.com/TissUUmaps/TissUUmaps) | TypeScript |  | A GPU-accelerated web application for visualization, annotation and sharing of spatial biology data | [Paper 2023](https://doi.org/10.1016/j.heliyon.2023.e15306) | 15 |
-| [Vitessce](https://github.com/vitessce/vitessce) | JavaScript |  | Vitessce is a visual integration tool for exploration of spatial single-cell experiments. | [Paper 2024](https://doi.org/10.1038/s41592-024-02436-x) | 275 |
-| [Viv](https://github.com/hms-dbmi/viv) | JavaScript | Xenium | Library for multiscale visualization of high-resolution multiplexed bioimaging data on the web. Directly renders Zarr and OME-TIFF. | [Paper 2022](https://doi.org/10.1038/s41592-022-01482-7) | 373 |
+| [TissUUmaps](https://github.com/TissUUmaps/TissUUmaps) | TypeScript |  | A GPU-accelerated web application for visualization, annotation and sharing of spatial biology data | [Paper 2023](https://doi.org/10.1016/j.heliyon.2023.e15306) | 18 |
+| [Vitessce](https://github.com/vitessce/vitessce) | JavaScript |  | Vitessce is a visual integration tool for exploration of spatial single-cell experiments. | [Paper 2024](https://doi.org/10.1038/s41592-024-02436-x) | 276 |
+| [Viv](https://github.com/hms-dbmi/viv) | JavaScript | Xenium | Library for multiscale visualization of high-resolution multiplexed bioimaging data on the web. Directly renders Zarr and OME-TIFF. | [Paper 2022](https://doi.org/10.1038/s41592-022-01482-7) | 374 |
 
 ## Panel & Probe Design
 
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
-| [dicey](https://github.com/gear-genomics/dicey) | C++ | ISS | In-silico PCR, primer design and padlock design for in-situ sequencing | [Paper 2026](https://doi.org/10.1093/nar/gkag445) | 55 |
+| [dicey](https://github.com/gear-genomics/dicey) | C++ | ISS | In-silico PCR, primer design and padlock design for in-situ sequencing | [Paper 2026](https://doi.org/10.1093/nar/gkag445) | 56 |
 | [geneBasis](https://github.com/MarioniLab/geneBasisR) 💤 | R |  | R package for gene selection using k-NN graphs. | [Preprint 2021](https://doi.org/10.1101/2021.08.10.455720) | 15 |
 | [gpsFISH](https://github.com/kharchenkolab/gpsFISH) 💤 | R |  | Optimization of gene panels for targeted spatial transcriptomics | [Paper 2024](https://doi.org/10.1186/s13059-024-03174-1) | 7 |
 | [off-target-probe-tracker](https://github.com/JEFworks-Lab/off-target-probe-tracker) | Python | Xenium | Pipeline to predict off-target binding via probe sequences |  | 17 |
@@ -117,27 +117,27 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | [MERlin](https://github.com/emanuega/MERlin) 💤 | Python | MERFISH/MERSCOPE | MERlin is an extensible analysis pipeline applied to decoding MERFISH data |  | 38 |
 | [PoSTcode](https://github.com/gerstung-lab/postcode) 💤 | Python |  | Decoding of image-based spatial transcriptomics | [Preprint 2021](https://doi.org/10.1101/2021.10.12.464086) | 3 |
 | [RS-FISH](https://github.com/JaneliaSciComp/RS-FISH) | Java | smFISH | Tool for precise, interactive, fast and scalable FISH spot detection | [Paper 2022](https://doi.org/10.1038/s41592-022-01669-y) | 55 |
-| [Spotiflow](https://github.com/weigertlab/spotiflow) | Python | ISS, smFISH | Accurate and efficient spot detection for microscopy data | [Paper 2025](https://doi.org/10.1038/s41592-025-02662-x) | 148 |
-| [starfish](https://github.com/spacetx/starfish) | Python | smFISH | starfish: unified pipelines for image-based transcriptomics | [Paper 2021](https://doi.org/10.21105/joss.02440) | 251 |
+| [Spotiflow](https://github.com/weigertlab/spotiflow) | Python | ISS, smFISH | Accurate and efficient spot detection for microscopy data | [Paper 2025](https://doi.org/10.1038/s41592-025-02662-x) | 149 |
+| [starfish](https://github.com/spacetx/starfish) | Python | smFISH | starfish: unified pipelines for image-based transcriptomics | [Paper 2021](https://doi.org/10.21105/joss.02440) | 252 |
 
 ## Cell Segmentation
 
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
-| [Baysor](https://github.com/kharchenkolab/Baysor) | Julia | Xenium | Bayesian Segmentation of Spatial Transcriptomics Data | [Paper 2021](https://doi.org/10.1038/s41587-021-01044-w) | 219 |
+| [Baysor](https://github.com/kharchenkolab/Baysor) | Julia | Xenium | Bayesian Segmentation of Spatial Transcriptomics Data | [Paper 2021](https://doi.org/10.1038/s41587-021-01044-w) | 222 |
 | [Bering](https://github.com/KANG-BIOINFO/Bering) 💤 | Python |  | GCN-based Segmentation Method for single-cell spatial transcriptomics data |  | 0 |
 | [BIDCell](https://github.com/SydneyBioX/BIDCell) 💤 | Python | Xenium, CosMx, MERFISH/MERSCOPE | Biologically-informed deep learning for cell segmentation of subcelluar spatial transcriptomics data | [Paper 2024](https://doi.org/10.1038/s41467-023-44560-w) | 51 |
-| [Cellpose](https://github.com/MouseLand/cellpose) | Python |  | a generalist algorithm for cellular segmentation with human-in-the-loop capabilities | [Preprint 2025](https://doi.org/10.1101/2025.04.28.651001) | 2457 |
-| [CellSAM](https://github.com/vanvalenlab/cellSAM) | Python |  | Codebase for "A Foundation Model for Cell Segmentation" | [Preprint 2023](https://doi.org/10.1101/2023.11.17.567630) | 221 |
+| [Cellpose](https://github.com/MouseLand/cellpose) | Python |  | a generalist algorithm for cellular segmentation with human-in-the-loop capabilities | [Preprint 2025](https://doi.org/10.1101/2025.04.28.651001) | 2463 |
+| [CellSAM](https://github.com/vanvalenlab/cellSAM) | Python |  | Codebase for "A Foundation Model for Cell Segmentation" | [Preprint 2023](https://doi.org/10.1101/2023.11.17.567630) | 222 |
 | [ClusterMap](https://github.com/LiuLab-Bioelectronics-Harvard/ClusterMap) 💤 | Python | STARmap | ClusterMap for multi-scale clustering analysis of spatial gene expression | [Paper 2021](https://doi.org/10.1038/s41467-021-26044-x) | 6 |
 | [ComSeg](https://github.com/fish-quant/ComSeg) | Python |  | Point-cloud, graph-based cell segmentation of transcripts in imaging-based spatial transcriptomics | [Paper 2024](https://doi.org/10.1038/s42003-024-06480-3) | 25 |
-| [DeepCell (Mesmer)](https://github.com/vanvalenlab/deepcell-tf) | Python |  | Deep Learning Library for Single Cell Analysis | [Paper 2016](https://doi.org/10.1371/journal.pcbi.1005177) | 480 |
+| [DeepCell (Mesmer)](https://github.com/vanvalenlab/deepcell-tf) | Python |  | Deep Learning Library for Single Cell Analysis | [Paper 2016](https://doi.org/10.1371/journal.pcbi.1005177) | 481 |
 | [FastReseg](https://github.com/Nanostring-Biostats/FastReseg) | R |  | FastReseg for detection and correction of cell segmentation error based on spatial profile of transcripts. | [Paper 2025](https://doi.org/10.1038/s41598-025-08733-5) | 17 |
 | [GeneSegNet](https://github.com/BoomStarcuc/GeneSegNet) 💤 | Python |  | Deep-learning cell segmentation that combines transcript locations with imaging | [Paper 2023](https://doi.org/10.1186/s13059-023-03054-0) | 18 |
-| [InstanSeg](https://github.com/instanseg/instanseg) | Python |  | InstanSeg is a pytorch-based cell and nucleus segmentation pipeline for fluorescence and brightfield microscopy images. | [Preprint 2024](https://doi.org/10.48550/arxiv.2408.15954) | 254 |
+| [InstanSeg](https://github.com/instanseg/instanseg) | Python |  | InstanSeg is a pytorch-based cell and nucleus segmentation pipeline for fluorescence and brightfield microscopy images. | [Preprint 2024](https://doi.org/10.48550/arxiv.2408.15954) | 255 |
 | [JSTA](https://github.com/wollmanlab/JSTA) 💤 | Python |  | Joint cell segmentation and cell type annotation for spatial transcriptomics | [Paper 2021](https://doi.org/10.15252/msb.202010108) | 15 |
 | [pciSeq](https://github.com/acycliq/pciSeq) | Python | ISS | A probabilistic cell typing algorithm for spatial transcriptomics. | [Paper 2019](https://doi.org/10.1038/s41592-019-0631-4) | 26 |
-| [Proseg](https://github.com/dcjones/proseg) | Rust | Xenium, CosMx, MERFISH/MERSCOPE | Probabilistic cell segmentation for in situ spatial transcriptomics | [Paper 2025](https://doi.org/10.1038/s41592-025-02697-0) | 198 |
+| [Proseg](https://github.com/dcjones/proseg) | Rust | Xenium, CosMx, MERFISH/MERSCOPE | Probabilistic cell segmentation for in situ spatial transcriptomics | [Paper 2025](https://doi.org/10.1038/s41592-025-02697-0) | 200 |
 | [rna2seg](https://github.com/fish-quant/rna2seg) | Python | CosMx, MERFISH/MERSCOPE | Deep-learning model for cell segmentation in imaging-based spatial transcriptomics | [Preprint 2025](https://doi.org/10.1101/2025.03.03.641259) | 25 |
 | [segger](https://github.com/EliHei2/segger_dev) | Python | Xenium | a cutting-edge cell segmentation model specifically designed for single-molecule resolved spatial omics datasets. It addresses the challenge of accurately segmenting individual cells in complex imaging datasets, leverag… | [Preprint 2025](https://doi.org/10.1101/2025.03.14.643160) | 91 |
 | [SpaCut](https://github.com/wenwenmin/SpaCut) | Jupyter Notebook | CosMx, MERFISH/MERSCOPE, Xenium | SpaCut: Transcript-aware Morphology Fusion for Robust Cell Segmentation in Subcellular Spatial Transcriptomics | [Paper 2026](https://doi.org/10.1002/advs.78423) | 5 |
@@ -163,7 +163,7 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | [MerQuaCo](https://github.com/AllenInstitute/merquaco) | Python | MERFISH/MERSCOPE | Quality control for image-based spatial transcriptomics (MERSCOPE) experiments |  | 8 |
 | [ovrlpy](https://github.com/HiDiHlabs/ovrl.py) | Python | Xenium, MERFISH/MERSCOPE | A python tool to investigate cell overlaps in imaging-based spatial transcriptomics data. |  | 40 |
 | [SpaceTrooper](https://github.com/drighelli/SpaceTrooper) | R | Xenium, CosMx, MERFISH/MERSCOPE | Quality control framework for imaging-based spatial transcriptomics (Xenium, CosMx, MERSCOPE) | [Preprint 2025](https://doi.org/10.64898/2025.12.24.696336) | 13 |
-| [SpatialQM](https://github.com/Center-for-Spatial-OMICs/SpatialQM) | R | Xenium, CosMx, MERFISH/MERSCOPE | Standardized QC metrics (transcripts per cell, FDR, signal-to-noise and more) for Xenium, CosMx and MERSCOPE; software arm of Spatial Touchstone | [Paper 2025](https://doi.org/10.1038/s41587-025-02811-9) | 16 |
+| [SpatialQM](https://github.com/Center-for-Spatial-OMICs/SpatialQM) | R | Xenium, CosMx, MERFISH/MERSCOPE | Standardized QC metrics (transcripts per cell, FDR, signal-to-noise and more) for Xenium, CosMx and MERSCOPE; software arm of Spatial Touchstone | [Paper 2025](https://doi.org/10.1038/s41587-025-02811-9) | 17 |
 
 ## Cell Type Annotation & Label Transfer
 
@@ -173,7 +173,7 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | [MapMyCells (cell_type_mapper)](https://github.com/AllenInstitute/cell_type_mapper) | Python |  | Implementation of hierarchical and correlation mapping algorithms for MapMyCells (https://brain-map.org/bkp/analyze/mapmycells) | [Preprint 2026](https://doi.org/10.64898/2026.03.06.710160) | 60 |
 | [NiCo](https://github.com/gruenlab/nico-wrapper) | Jupyter Notebook | Xenium, MERFISH/MERSCOPE, seqFISH | NiCo workflow: cell type annotation of single-cell-resolution spatial data, niche interactions and gene-program covariation. Wraps [nico-sc-sp](https://github.com/ankitbioinfo/nico_tutorial) | [Paper 2024](https://doi.org/10.1038/s41467-024-54973-w) | 1 |
 | [rctd-py](https://github.com/p-gueguen/rctd-py) | Python | Xenium, CosMx, MERFISH/MERSCOPE | GPU-accelerated RCTD for spatial transcriptomics | [Paper 2021](https://doi.org/10.1038/s41587-021-00830-w) | 67 |
-| [spacexr (RCTD, C-SIDE)](https://github.com/dmcable/spacexr) | R | MERFISH/MERSCOPE | Spatial-eXpression-R: Cell type identification (including cell type mixtures) and cell type-specific differential expression for spatial transcriptomics | [Paper 2021](https://doi.org/10.1038/s41587-021-00830-w) | 495 |
+| [spacexr (RCTD, C-SIDE)](https://github.com/dmcable/spacexr) | R | MERFISH/MERSCOPE | Spatial-eXpression-R: Cell type identification (including cell type mixtures) and cell type-specific differential expression for spatial transcriptomics | [Paper 2021](https://doi.org/10.1038/s41587-021-00830-w) | 498 |
 | [STELLAR](https://github.com/snap-stanford/stellar) 💤 | Python |  | Geometric deep learning that transfers cell type labels to spatially resolved single-cell data | [Paper 2022](https://doi.org/10.1038/s41592-022-01651-8) | 73 |
 | [TACCO](https://github.com/simonwm/tacco) | Python |  | TACCO: Transfer of Annotations to Cells and their COmbinations | [Paper 2023](https://doi.org/10.1038/s41587-023-01657-3) | 70 |
 
@@ -188,20 +188,20 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | [SpaGE](https://github.com/tabdelaal/SpaGE) 💤 | Python |  | Enhancing spatial transcriptomics data by predicting the expression of unmeasured genes from a dissociated scRNA-seq data | [Paper 2020](https://doi.org/10.1093/nar/gkaa740) | 44 |
 | [SpaOTsc](https://github.com/zcang/SpaOTsc) | Python |  | Optimal-transport mapping of scRNA-seq cells to space and inference of spatial signalling relationships | [Paper 2020](https://doi.org/10.1038/s41467-020-15968-5) | 48 |
 | [stPlus](https://github.com/xy-chen16/stPlus) 💤 | Python | smFISH | stPlus: reference-based enhancement of spatial transcriptomics | [Paper 2021](https://doi.org/10.1093/bioinformatics/btab298) | 21 |
-| [Tangram](https://github.com/broadinstitute/Tangram) | Python |  | Spatial alignment of single cell transcriptomic data. | [Paper 2021](https://doi.org/10.1038/s41592-021-01264-7) | 377 |
+| [Tangram](https://github.com/broadinstitute/Tangram) | Python |  | Spatial alignment of single cell transcriptomic data. | [Paper 2021](https://doi.org/10.1038/s41592-021-01264-7) | 379 |
 | [uniPort](https://github.com/caokai1073/uniPort) | Python |  | a unified single-cell data integration framework by optimal transport | [Paper 2022](https://doi.org/10.1038/s41467-022-35094-8) | 41 |
 
 ## Spatial Domains & Niches
 
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
-| [BANKSY](https://github.com/prabhakarlab/Banksy) | R | Xenium, CosMx, MERFISH/MERSCOPE, seqFISH, STARmap | BANKSY: spatial clustering. Python version: [Banksy_py](https://github.com/prabhakarlab/Banksy_py) | [Paper 2024](https://doi.org/10.1038/s41588-024-01664-3) | 172 |
+| [BANKSY](https://github.com/prabhakarlab/Banksy) | R | Xenium, CosMx, MERFISH/MERSCOPE, seqFISH, STARmap | BANKSY: spatial clustering. Python version: [Banksy_py](https://github.com/prabhakarlab/Banksy_py) | [Paper 2024](https://doi.org/10.1038/s41588-024-01664-3) | 173 |
 | [CellCharter](https://github.com/CSOgroup/cellcharter) | Python | Xenium, CosMx, MERFISH/MERSCOPE, seqFISH | A Python package for the identification, characterization and comparison of spatial clusters from spatial -omics data. | [Paper 2023](https://doi.org/10.1038/s41588-023-01588-4) | 206 |
 | [celltransformer](https://github.com/abbasilab/celltransformer) | Jupyter Notebook | MERFISH/MERSCOPE | Transformer based region discovery in spatial transcriptomics (but mostly MERFISH) datasets | [Paper 2025](https://doi.org/10.1038/s41467-025-64259-4) | 21 |
 | [cosmim](https://github.com/barondu/cosmim) | Jupyter Notebook | MERFISH/MERSCOPE, STARmap, Xenium, smFISH | CoSMIM: redefining the niche as multi-scale neighbourhood gene covariance for training-free spatial-domain identification | [Preprint 2026](https://doi.org/10.64898/2026.10.20.760373) | 0 |
 | [CytoCommunity](https://github.com/huBioinfo/CytoCommunity) | Python | MERFISH/MERSCOPE | A spatial omics data analysis tool that enables both unsupervised and supervised discovery of complex tissue cellular neighborhoods from cell phenotypes. | [Paper 2024](https://doi.org/10.1038/s41592-023-02124-2) | 27 |
 | [GASTON](https://github.com/raphael-group/GASTON) | Python | Xenium, MERFISH/MERSCOPE | GASTON: deep learning algorithm learns "topography" of a tissue slice from spatial transcriptomics data | [Paper 2025](https://doi.org/10.1038/s41592-024-02503-3) | 77 |
-| [GraphST](https://github.com/JinmiaoChenLab/GraphST) 💤 | Python |  | Graph self-supervised contrastive learning for spatial clustering, integration and deconvolution | [Paper 2023](https://doi.org/10.1038/s41467-023-36796-3) | 165 |
+| [GraphST](https://github.com/JinmiaoChenLab/GraphST) 💤 | Python |  | Graph self-supervised contrastive learning for spatial clustering, integration and deconvolution | [Paper 2023](https://doi.org/10.1038/s41467-023-36796-3) | 166 |
 | [Kontext](https://github.com/cantinilab/Kontext) | Python | Xenium | Kontext: Kernel-based method bridging spatial domain identification and cell-cell communication | [Preprint 2026](https://doi.org/10.64898/2026.10.26.761813) | 1 |
 | [NicheCompass](https://github.com/Lotfollahi-lab/nichecompass) | Python |  | End-to-end analysis of spatial multi-omics data | [Paper 2025](https://doi.org/10.1038/s41588-025-02120-6) | 136 |
 | [scNiche](https://github.com/ZJUFanLab/scNiche) | Python | MERFISH/MERSCOPE, STARmap | a computational framework to identify and characterize cell niches from spatial omics data at single-cell resolution |  | 58 |
@@ -218,7 +218,7 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | [EnrichMap](https://github.com/secrierlab/EnrichMap) | Python | Xenium, MERFISH/MERSCOPE | EnrichMap: Spatially-informed enrichment analysis for functional interpretation of spatial transcriptomics. | [Preprint 2025](https://doi.org/10.1101/2025.05.30.656960) | 17 |
 | [RIPPLE](https://github.com/Maier-Lab/RIPPLE) | R | Xenium, CosMx, MERFISH/MERSCOPE | RIPPLE - Spatial transcriptomics analysis of a cell's influence on its neighbors' transcriptome | [Preprint 2026](https://doi.org/10.64898/2026.07.23.740288) | 41 |
 | [sosta](https://github.com/sgunz/sosta) | R |  | Spatial Omics Structure Analysis (sosta) | [Paper 2026](https://doi.org/10.1371/journal.pcbi.1014551) | 10 |
-| [spatstat](https://github.com/spatstat/spatstat) | R |  | R toolbox for spatial point pattern analysis | [Paper 2005](https://doi.org/10.18637/jss.v012.i06) | 209 |
+| [spatstat](https://github.com/spatstat/spatstat) | R |  | R toolbox for spatial point pattern analysis | [Paper 2005](https://doi.org/10.18637/jss.v012.i06) | 210 |
 | [SPIAT](https://github.com/TrigosTeam/SPIAT) | R |  | Spatial Image Analysis of Tissues: co-localization, neighbourhood and heterogeneity metrics for cell-level data | [Paper 2023](https://doi.org/10.1038/s41467-023-37822-0) | 30 |
 | [spicyR](https://github.com/SydneyBioX/spicyR) | R | Xenium, CosMx | Tests for changes in spatial co-localization of cell types between conditions across samples | [Paper 2022](https://doi.org/10.1093/bioinformatics/btac268) | 12 |
 | [Statial](https://github.com/SydneyBioX/Statial) | R |  | Context-aware analysis of cell-type spatial relationships (Kontextual) and cell-state changes | [Preprint 2024](https://doi.org/10.1101/2024.09.03.611109) | 7 |
@@ -229,8 +229,8 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 |---|---|---|---|---|--:|
 | [Hotspot](https://github.com/YosefLab/Hotspot) | Python |  | Finds informative genes and gene modules on a cell-similarity graph, including spatial neighbourhoods | [Paper 2021](https://doi.org/10.1016/j.cels.2021.04.005) | 171 |
 | [NicheDE](https://github.com/kaishumason/NicheDE) | R |  | NicheDE is a method that detects context dependent changes in gene expression in spatial transcriptomic data. | [Preprint 2023](https://doi.org/10.1101/2023.01.03.522646) | 23 |
-| [nnSVG](https://github.com/lmweber/nnSVG) | R |  | nnSVG: scalable method to identify spatially variable genes (SVGs) in spatially-resolved transcriptomics data | [Paper 2023](https://doi.org/10.1038/s41467-023-39748-z) | 25 |
-| [SPARK / SPARK-X](https://github.com/xzhoulab/SPARK) 💤 | R | MERFISH/MERSCOPE, seqFISH | Spatially resolved transcriptomic analysis | [Paper 2021](https://doi.org/10.1186/s13059-021-02404-0) | 68 |
+| [nnSVG](https://github.com/lmweber/nnSVG) | R |  | nnSVG: scalable method to identify spatially variable genes (SVGs) in spatially-resolved transcriptomics data | [Paper 2023](https://doi.org/10.1038/s41467-023-39748-z) | 26 |
+| [SPARK / SPARK-X](https://github.com/xzhoulab/SPARK) 💤 | R | MERFISH/MERSCOPE, seqFISH | Spatially resolved transcriptomic analysis | [Paper 2021](https://doi.org/10.1186/s13059-021-02404-0) | 69 |
 | [SpatialDE](https://github.com/Teichlab/SpatialDE) 💤 | Python | MERFISH/MERSCOPE, seqFISH | Test genes for Spatial Variation | [Paper 2018](https://doi.org/10.1038/nmeth.4636) | 193 |
 | [XeniumSpatialAnalysis](https://github.com/MargoKapustina/XeniumSpatialAnalysis) | R | Xenium | R-based Xenium Spatial Analysis Toolkit to assess gene expression gradients | [Paper 2024](https://doi.org/10.1016/j.celrep.2024.113842) | 38 |
 
@@ -239,8 +239,8 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
 | [CellNeighborEX](https://github.com/hkim240/CellNeighborEX) | Python |  | CellNeighborEX: Deciphering Neighbor-Dependent Gene Expression from Spatial Transcriptomics Data | [Paper 2023](https://doi.org/10.15252/msb.202311670) | 15 |
-| [COMMOT](https://github.com/zcang/COMMOT) | Python |  | Collective optimal transport inference of cell–cell communication in spatial transcriptomics | [Paper 2023](https://doi.org/10.1038/s41592-022-01728-4) | 153 |
-| [LIANA+](https://github.com/scverse/liana) | Python | Xenium | LIANA+: an all-in-one framework for cell-cell communication | [Paper 2024](https://doi.org/10.1038/s41556-024-01469-w) | 327 |
+| [COMMOT](https://github.com/zcang/COMMOT) | Python |  | Collective optimal transport inference of cell–cell communication in spatial transcriptomics | [Paper 2023](https://doi.org/10.1038/s41592-022-01728-4) | 154 |
+| [LIANA+](https://github.com/scverse/liana) | Python | Xenium | LIANA+: an all-in-one framework for cell-cell communication | [Paper 2024](https://doi.org/10.1038/s41556-024-01469-w) | 330 |
 | [mistyR](https://github.com/saezlab/mistyR) | R |  | Multiview Intercellular SpaTial modeling framework | [Paper 2022](https://doi.org/10.1186/s13059-022-02663-5) | 76 |
 | [NCEM](https://github.com/theislab/ncem) 💤 | Python |  | Learning cell communication from spatial graphs of cells | [Paper 2022](https://doi.org/10.1038/s41587-022-01467-z) | 121 |
 | [NICHES](https://github.com/msraredon/NICHES) | R |  | Niche Interactions and Cellular Heterogeneity in Extracellular Signaling | [Paper 2022](https://doi.org/10.1093/bioinformatics/btac775) | 61 |
@@ -251,14 +251,14 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
 | [bcpd](https://github.com/ohirose/bcpd) | C | MERFISH/MERSCOPE | Domain Elastic Transform / Bayesian Coherent Point Drift | [Paper 2026](https://doi.org/10.1109/tpami.2026.3733393) | 377 |
-| [CAST](https://github.com/wanglab-broad/CAST) 💤 | Python |  | Search-and-match alignment of spatial omics samples at single-cell resolution | [Paper 2024](https://doi.org/10.1038/s41592-024-02410-7) | 44 |
+| [CAST](https://github.com/wanglab-broad/CAST) 💤 | Python |  | Search-and-match alignment of spatial omics samples at single-cell resolution | [Paper 2024](https://doi.org/10.1038/s41592-024-02410-7) | 45 |
 | [GPSA](https://github.com/andrewcharlesjones/spatial-alignment) 💤 | Python |  | Alignment of spatial genomics data using deep Gaussian processes | [Preprint 2022](https://doi.org/10.1101/2022.01.10.475692) | 32 |
 | [Palom](https://github.com/labsyspharm/palom) | Python |  | Piecewise alignment for layers of mosaics |  | 68 |
 | [PASTE](https://github.com/raphael-group/paste) | Python |  | Probabilistic Alignment of Spatial Transcriptomics Experiments | [Paper 2022](https://doi.org/10.1038/s41592-022-01459-6) | 106 |
 | [SLAT](https://github.com/gao-lab/SLAT) | Python |  | Spatial-Linked Alignment Tool | [Paper 2023](https://doi.org/10.1038/s41467-023-43105-5) | 95 |
 | [SpatialEx](https://github.com/KEAML-JLU/SpatialEx) | Jupyter Notebook | Xenium | The source code for "High-Parameter Spatial Multi-Omics through Histology-Anchored Integration" | [Paper 2025](https://doi.org/10.1038/s41592-025-02926-6) | 39 |
-| [STalign](https://github.com/JEFworks-Lab/STalign) | Python | Xenium, MERFISH/MERSCOPE, STARmap | Python tool for alignment of spatial transcriptomics (ST) data using diffeomorphic metric mapping | [Paper 2023](https://doi.org/10.1038/s41467-023-43915-7) | 116 |
-| [VALIS](https://github.com/MathOnco/valis) | Python |  | Virtual Alignment of pathoLogy Image Series | [Paper 2023](https://doi.org/10.1038/s41467-023-40218-9) | 249 |
+| [STalign](https://github.com/JEFworks-Lab/STalign) | Python | Xenium, MERFISH/MERSCOPE, STARmap | Python tool for alignment of spatial transcriptomics (ST) data using diffeomorphic metric mapping | [Paper 2023](https://doi.org/10.1038/s41467-023-43915-7) | 118 |
+| [VALIS](https://github.com/MathOnco/valis) | Python |  | Virtual Alignment of pathoLogy Image Series | [Paper 2023](https://doi.org/10.1038/s41467-023-40218-9) | 252 |
 | [wsireg](https://github.com/NHPatterson/wsireg) 💤 | Python |  | multimodal whole slide image registration in a graph structure |  | 106 |
 
 ## Foundation Models & AI Agents
@@ -271,7 +271,7 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 | [Nicheformer](https://github.com/theislab/nicheformer) | Python |  | Repository for Nicheformer: a foundation model for single-cell and spatial omics | [Preprint 2024](https://doi.org/10.1101/2024.04.15.589472) | 181 |
 | [Novae](https://github.com/prism-oncology/novae) | Python |  | Graph-based foundation model for spatial transcriptomics data. Zero-shot spatial domain inference, batch-effect correction, and many other features. | [Paper 2025](https://doi.org/10.1038/s41592-025-02899-6) | 167 |
 | [scGPT-spatial](https://github.com/bowang-lab/scGPT-spatial) | Python | Xenium, MERFISH/MERSCOPE | scGPT continually pretrained on spatial transcriptomics, including imaging-based data | [Preprint 2025](https://doi.org/10.1101/2025.02.05.636714) | 145 |
-| [SpatialAgent](https://github.com/Genentech/SpatialAgent) | Python |  | A harness for spatial biology | [Preprint 2025](https://doi.org/10.1101/2025.04.03.646459) | 225 |
+| [SpatialAgent](https://github.com/Genentech/SpatialAgent) | Python |  | A harness for spatial biology | [Preprint 2025](https://doi.org/10.1101/2025.04.03.646459) | 226 |
 | [STAgent](https://github.com/LiuLab-Bioelectronics-Harvard/STAgent) | Python |  | STAgent is a multimodal LLM-based AI agent that enables deep research about spatial transcriptomics data | [Preprint 2025](https://doi.org/10.1101/2025.04.01.646731) | 64 |
 
 ## Benchmarks & Simulators
@@ -287,8 +287,8 @@ Every Monday a GitHub Action searches GitHub and Europe PMC (PubMed + bioRxiv/me
 
 | Tool | Language | Platforms | Description | Paper | ★ |
 |---|---|---|---|---|--:|
-| [Allen Brain Cell Atlas (abc_atlas_access)](https://github.com/AllenInstitute/abc_atlas_access) | Python |  | Documentation and examples demonstrating how to access data from the Allen Brain Cell Atlas | [Paper 2023](https://doi.org/10.1038/s41586-023-06812-z) | 132 |
-| [HEST](https://github.com/mahmoodlab/HEST) | Python | Xenium | Integrating histology and spatial transcriptomics - NeurIPS 2024 | [Preprint 2024](https://doi.org/10.48550/arxiv.2406.16192) | 451 |
+| [Allen Brain Cell Atlas (abc_atlas_access)](https://github.com/AllenInstitute/abc_atlas_access) | Python |  | Documentation and examples demonstrating how to access data from the Allen Brain Cell Atlas | [Paper 2023](https://doi.org/10.1038/s41586-023-06812-z) | 135 |
+| [HEST](https://github.com/mahmoodlab/HEST) | Python | Xenium | Integrating histology and spatial transcriptomics - NeurIPS 2024 | [Preprint 2024](https://doi.org/10.48550/arxiv.2406.16192) | 454 |
 | [SODB (pysodb)](https://github.com/TencentAILabHealthcare/pysodb) 💤 | Python |  | Python access to SODB, a database of public spatial omics datasets | [Paper 2023](https://doi.org/10.1038/s41592-023-01773-7) | 30 |
 
 ## Guides, Tutorials & Reviews
@@ -306,9 +306,56 @@ Found by the weekly search and not yet checked. Treat these as leads, not recomm
 
 | Tool | Suggested category | Platforms | Description | Paper | Found |
 |---|---|---|---|---|---|
+| [XenoType](https://doi.org/10.64898/2026.11.24.768971) | Registration, Alignment & Histology | Xenium | XenoType: Decoding cellular identity in breast cancer histology through molecular supervision *(no code repository found yet)* | [Preprint 2026](https://doi.org/10.64898/2026.11.24.768971) | 2026-11-30 |
+| [Syndri](https://doi.org/10.64898/2026.11.24.751906) | Normalization, Denoising & Correction | Xenium, CosMx, MERFISH/MERSCOPE | Syndri: Context-aware removal of transcript spillover in imaging-based spatial transcriptomics *(no code repository found yet)* | [Preprint 2026](https://doi.org/10.64898/2026.11.24.751906) | 2026-11-30 |
+| [STP-Bench](https://github.com/NEXGEM/STP-Bench) | Foundation Models & AI Agents | Xenium |  | [Preprint 2026](https://doi.org/10.64898/2026.06.19.26356060) | 2026-11-30 |
+| [stMMR](https://github.com/nayu0419/stMMR) 💤 | Spatial Domains & Niches | CosMx | stMMR |  | 2026-11-30 |
+| [STEM](https://github.com/WhirlFirst/STEM) 💤 | Gene Imputation & scRNA-seq Mapping | seqFISH | A Method for Mapping Single-cell and Spatial Transcriptomics Data with Transfer Learning |  | 2026-11-30 |
+| [Steamboat](https://github.com/ma-compbio-lab/Steamboat) | General Frameworks & Toolkits | CosMx, MERFISH/MERSCOPE | An interpretable AI framework for uncovering multiscale cellular interactions and predicting spatial perturbation responses in tissues. |  | 2026-11-30 |
+| [STdeconv_benchmark](https://github.com/leihouyeung/STdeconv_benchmark) 💤 | Benchmarks & Simulators | MERFISH/MERSCOPE, seqFISH | The benchmarking of spatial transcriptomics deconvolution methods |  | 2026-11-30 |
+| [st_datasets](https://github.com/hannshu/st_datasets) | Datasets & Atlases | smFISH | This repository will continuously collect annotated spatial transcriptomic datasets. 本仓库将持续收集空间转录组数据集 | [Paper 2022](https://doi.org/10.1016/j.cell.2022.04.003) | 2026-11-30 |
+| [ST-analysis](https://github.com/Single-Cell-Genomics-Group-CNAG-CRG/ST-analysis) 💤 | Viewers & Visualization | MERFISH/MERSCOPE, STARmap, ISS | General notes and resources on how to analyze Spatial Transcriptomics data | [Preprint 2019](https://doi.org/10.1101/619197) | 2026-11-30 |
+| [SRTBenchmark](https://github.com/ZJUFanLab/SRTBenchmark) | Benchmarks & Simulators | Xenium, CosMx, MERFISH/MERSCOPE, seqFISH, STARmap | Benchmarking spatial clustering methods for spatial resolved transcriptomics | [Paper 2025](https://doi.org/10.1002/imt2.70084) | 2026-11-30 |
+| [SpatialZoomer](https://github.com/Li-Xinqi/SpatialZoomer) | Spatial Domains & Niches | Xenium, MERFISH/MERSCOPE |  |  | 2026-11-30 |
+| [spatialxgene](https://github.com/murti-abhishek/spatialxgene) | Viewers & Visualization | Xenium | Interactive spatial transcriptomics viewer for h5ad files |  | 2026-11-30 |
+| [SpatialAgingClock](https://github.com/sunericd/SpatialAgingClock) | Pipelines & Workflows | MERFISH/MERSCOPE, STARmap |  |  | 2026-11-30 |
+| [SPACEL](https://github.com/QuKunLab/SPACEL) 💤 | General Frameworks & Toolkits | MERFISH/MERSCOPE, STARmap |  |  | 2026-11-30 |
+| [SOTIP](https://github.com/TencentAILabHealthcare/SOTIP) 💤 | Spatial Domains & Niches | seqFISH, smFISH |  | [Paper 2022](https://doi.org/10.1038/s41467-022-34867-5) | 2026-11-30 |
+| [SequencingCancerFinder](https://github.com/Patchouli-M/SequencingCancerFinder) | Data Formats, Readers & Conversion | MERFISH/MERSCOPE |  |  | 2026-11-30 |
+| [scProjection](https://github.com/quon-titative-biology/scProjection) 💤 | Cell Type Annotation & Label Transfer | MERFISH/MERSCOPE, smFISH | Projecting RNA measurements onto single cell atlases to extract cell type-specific expression profiles using scProjection |  | 2026-11-30 |
+| [scGCO](https://github.com/WangPeng-Lab/scGCO) 💤 | Viewers & Visualization | MERFISH/MERSCOPE | Single-cell Graph Cuts Optimization |  | 2026-11-30 |
+| [RedeFISH](https://github.com/Roshan1992/RedeFISH) | Cell Segmentation |  |  | [Paper 2026](https://doi.org/10.34133/research.1304) | 2026-11-30 |
+| [PHARAOH](https://github.com/yaosicong1999/PHARAOH) | Registration, Alignment & Histology | Xenium, CosMx | PHARAOH: cross-modality alignment of spatial transcriptomics, multiplexed imaging and histology. Automatic, GPU-free whole-slide registration of DAPI/DNA and H&E images from Xenium, CosMx, Orion, CODEX, CyCIF and relate… |  | 2026-11-30 |
+| [PaintSHOP_resources](https://github.com/beliveau-lab/PaintSHOP_resources) 💤 | Viewers & Visualization | MERFISH/MERSCOPE | A collection of downloadable resources accompanying the PaintSHOP application. | [Preprint 2020](https://doi.org/10.1101/2020.07.05.188797) | 2026-11-30 |
+| [Optimized Tissue Microarray for In Situ Characterization of…](https://doi.org/10.3791/74227) | Cell Segmentation | Xenium | Optimized Tissue Microarray for In Situ Characterization of Central Nervous System Tumors Using a Spatial Transcriptomics Platform *(no code repository found yet)* | [Paper 2026](https://doi.org/10.3791/74227) | 2026-11-30 |
+| [NovAST](https://doi.org/10.64898/2026.11.18.767106) | Cell Type Annotation & Label Transfer | Xenium, CosMx, MERFISH/MERSCOPE | NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics *(no code repository found yet)* | [Preprint 2026](https://doi.org/10.64898/2026.11.18.767106) | 2026-11-30 |
+| [NicheTrans](https://github.com/YSTLab/NicheTrans) | Spatial Domains & Niches | STARmap |  | [Paper 2026](https://doi.org/10.1038/s41592-026-03153-3) | 2026-11-30 |
+| [MoleculeExperiment](https://github.com/SydneyBioX/MoleculeExperiment) 💤 | Datasets & Atlases | Xenium, CosMx, MERFISH/MERSCOPE |  |  | 2026-11-30 |
+| [ML-SRT](https://github.com/JunMa11/ML-SRT) 💤 | Registration, Alignment & Histology |  | Machine learning methods for spatially resolved transcriptomics with histology images: a collection of related resources. | [Preprint 2021](https://doi.org/10.1101/2021.12.07.471629) | 2026-11-30 |
+| [MICCAI-OpenSourcePapers](https://github.com/JunMa11/MICCAI-OpenSourcePapers) | Datasets & Atlases | Xenium | MICCAI 2019-2026 Open Source Papers |  | 2026-11-30 |
+| [MERFISH_analysis](https://github.com/ZhuangLab/MERFISH_analysis) 💤 | Pipelines & Workflows | MERFISH/MERSCOPE | Matlab software for the analysis of MERFISH data and the construction of MERFISH probes. |  | 2026-11-30 |
+| [Lynx](https://github.com/azizilab/Lynx) | Viewers & Visualization | Xenium |  | [Preprint 2026](https://doi.org/10.64898/2026.07.09.737574) | 2026-11-30 |
+| [LabClaw](https://github.com/wu-yc/LabClaw) | Pipelines & Workflows | MERFISH/MERSCOPE | LabClaw – Operating Layer for LabOS (Stanford-Princeton AI Co-Scientists) |  | 2026-11-30 |
+| [imcanalysis](https://github.com/dr-michael-haley/imcanalysis) | General Frameworks & Toolkits | MERFISH/MERSCOPE | This is a pipeline for analysing high-dimensional tissue data in a HPC environment. It includes tools for analysing IMC data in the Scanpy ecosystem, but also several image-based analysis tools. Currently, most of the t… |  | 2026-11-30 |
+| [ili](https://github.com/MolecularCartography/ili) 💤 | Viewers & Visualization | Molecular Cartography | Web-based software for visualization of molecular maps in 2D and 3D |  | 2026-11-30 |
+| [hippocampus-xenium-analysis](https://github.com/rebeccasakko/hippocampus-xenium-analysis) | Cell Type Annotation & Label Transfer | Xenium | Xenium spatial transcriptomics pipeline - hippocampus cell-type composition, Abisambra lab | [Preprint 2026](https://doi.org/10.64898/2026.11.24.768995) | 2026-11-30 |
+| [GraphPCA-Turbo](https://github.com/YANG-ERA/GraphPCA-Turbo) | Pipelines & Workflows | MERFISH/MERSCOPE | Scalable graph-regularized dimension reduction for million-cell and multi-section spatial transcriptomics via GraphPCA-Turbo |  | 2026-11-30 |
+| [GAGE-seq](https://github.com/ma-compbio/GAGE-seq) | Cell Type Annotation & Label Transfer | MERFISH/MERSCOPE | Data processing and analysis workflow for GAGE-seq, a coassay of single-cell HiC and single-cell RNA-seq | [Paper 2023](https://doi.org/10.1038/s41588-022-01256-z) | 2026-11-30 |
+| [ELLA-mix](https://doi.org/10.64898/2026.11.23.768697) | Segmentation-free & Subcellular Analysis | Xenium, seqFISH | ELLA-mix: Detecting Cell-to-Cell Heterogeneity in Subcellular RNA Localization *(no code repository found yet)* | [Preprint 2026](https://doi.org/10.64898/2026.11.23.768697) | 2026-11-30 |
+| [DeepLinc](https://github.com/xryanglab/DeepLinc) 💤 | Cell Type Annotation & Label Transfer | seqFISH | De novo reconstruction of cell interaction landscapes from single-cell spatial transcriptome data |  | 2026-11-30 |
+| [DailyArXiv](https://github.com/tangwen-qian/DailyArXiv) | Viewers & Visualization | Xenium, CosMx |  | [Preprint 2026](https://doi.org/10.48550/arxiv.2611.06811) | 2026-11-30 |
+| [csde](https://github.com/YosefLab/csde) | Pipelines & Workflows | MERFISH/MERSCOPE |  | [Preprint 2026](https://doi.org/10.64898/2026.01.15.699786) | 2026-11-30 |
+| [Copykat_python](https://github.com/navinlabcode/Copykat_python) | Pipelines & Workflows | Xenium | The Copykat re-write in Python |  | 2026-11-30 |
+| [codex-omics-skills](https://github.com/ning2978/codex-omics-skills) | Quality Control | Xenium |  |  | 2026-11-30 |
+| [cellmarkeraccordion](https://github.com/TebaldiLab/cellmarkeraccordion) | Cell Type Annotation & Label Transfer | MERFISH/MERSCOPE |  | [Paper 2025](https://doi.org/10.1038/s41467-025-60900-4) | 2026-11-30 |
+| [celcomen](https://github.com/Teichlab/celcomen) | Benchmarks & Simulators | Xenium |  |  | 2026-11-30 |
+| [CCST](https://github.com/xiaoyeye/CCST) 💤 | General Frameworks & Toolkits | MERFISH/MERSCOPE, seqFISH | Cell clustering for spatial transcriptomics data with graph neural network |  | 2026-11-30 |
+| [Brain_genomic_data](https://github.com/mdozmorov/Brain_genomic_data) | General Frameworks & Toolkits | MERFISH/MERSCOPE | Brain-related -omics data | [Preprint 2022](https://doi.org/10.1101/2022.10.26.513573) | 2026-11-30 |
+| [analysis_guides](https://github.com/10XGenomics/analysis_guides) | Viewers & Visualization | Xenium | 10x Genomics analysis guides files |  | 2026-11-30 |
+| [An interpretable framework for decoding transcriptomic foun…](https://doi.org/10.64898/2026.11.16.767062) | Spatial Domains & Niches | Xenium, CosMx | An interpretable framework for decoding transcriptomic foundation models *(no code repository found yet)* | [Preprint 2026](https://doi.org/10.64898/2026.11.16.767062) | 2026-11-30 |
 | [xenium_analysis_pipeline](https://github.com/bdsc-tds/xenium_analysis_pipeline) | Pipelines & Workflows | Xenium | A Snakemake pipeline for Xenium data analysis. | [Preprint 2025](https://doi.org/10.1101/2025.04.23.649965) | 2026-11-23 |
 | [UCS](https://github.com/YangLabHKUST/UCS) | Cell Segmentation | Xenium, CosMx, MERFISH/MERSCOPE | Code for "UCS: a unified approach to cell segmentation for subcellular spatial transcriptomics" |  | 2026-11-23 |
-| [Steamboat](https://github.com/ma-compbio/Steamboat) | General Frameworks & Toolkits | CosMx, MERFISH/MERSCOPE | Steamboat is an interpretable framework to study multiscale cellular interactions in tissues |  | 2026-11-23 |
+| [Steamboat](https://github.com/ma-compbio-lab/Steamboat) | General Frameworks & Toolkits | CosMx, MERFISH/MERSCOPE | Steamboat is an interpretable framework to study multiscale cellular interactions in tissues |  | 2026-11-23 |
 | [stDiff](https://github.com/fdu-wangfeilab/stDiff) 💤 | General Frameworks & Toolkits | MERFISH/MERSCOPE | A novel method named stDiff investigates the potential of employing diffusion models for single-cell omics generation. |  | 2026-11-23 |
 | [Spotscape](https://github.com/yunhak0/Spotscape) | General Frameworks & Toolkits | CosMx | The official source code for "Global Context-aware Representation Learning for Spatially Resolved Transcriptomics", accepted at ICML2025 | [Paper 2022](https://doi.org/10.1186/s40478-022-01494-6) | 2026-11-23 |
 | [SpiceMix](https://github.com/ma-compbio/SpiceMix) 💤 | Cell Type Annotation & Label Transfer | MERFISH/MERSCOPE, seqFISH | spatial transcriptome, single cell | [Paper 2023](https://doi.org/10.1038/s41588-022-01256-z) | 2026-11-23 |
@@ -448,4 +495,4 @@ Found by the weekly search and not yet checked. Treat these as leads, not recomm
 - **Papers** linked from a repo are the first DOI in its README that resolves in Crossref or DataCite; preprints are labelled *Preprint*.
 - **Limits:** keyword search misses tools that never name a platform, classification is approximate, and the paper link can occasionally be a related paper rather than the tool's own. Corrections are welcome via [CONTRIBUTING.md](CONTRIBUTING.md).
 
-*Last list change: 2026-11-23.*
+*Last list change: 2026-11-30.*
